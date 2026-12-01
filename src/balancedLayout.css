@@ -76,8 +76,10 @@
  .performance-flat .performance-top::after,.performance-flat .sales::before{left:-39px;right:-40px}
 }
 /* Ground Sales Performance at the same bottom inset as the left footer. */
-@media(min-width:1700px){
- .performance-flat{display:flex;flex-direction:column;padding-bottom:54px}
+@media(min-width:1200px){
+ .app{--panel-bottom-inset:62.5px}
+ .chat .composer-area{margin-bottom:var(--panel-bottom-inset)}
+ .performance-flat{display:flex;flex-direction:column;min-height:0;padding-bottom:var(--panel-bottom-inset)}
  .performance-flat .performance-top{flex-shrink:0}
  .performance-flat .performance-content{display:flex;flex-direction:column;flex:1;margin:0;width:100%;gap:32px}
  .performance-flat .purchases,.performance-flat .sales{flex-shrink:0}
@@ -88,14 +90,13 @@
 @media(min-width:1700px){
  .performance-flat .revenue-summary{grid-template-columns:max-content max-content;justify-content:space-between}
 }
+@media(min-width:1200px) and (max-width:1699px){
+ .app{--panel-bottom-inset:31.5px}
+}
 /* Short desktop viewports: keep the revenue footer visible without changing
    the 1920x1080 reference. Expanded purchases remain reachable by panel scrolling. */
-@media(min-width:1200px) and (max-width:1699px) and (max-height:950px){
- /* Match the visible Settings icon, 9.5px inside its 44px button. */
- .app{--laptop-bottom-inset:31.5px}
- .chat .composer-area{margin-bottom:var(--laptop-bottom-inset)}
- .performance-flat{display:flex;flex-direction:column;min-height:0;padding-left:23px;padding-bottom:var(--laptop-bottom-inset)}
- .performance-flat .performance-top::after,.performance-flat .sales::before{left:-23px}
+@media(min-width:1200px) and (max-height:1050px){
+ .performance-flat{padding-bottom:var(--panel-bottom-inset)}
  .performance-flat .performance-top{flex-shrink:0;margin-bottom:48px}
  .performance-flat .performance-content{display:flex;flex-direction:column;flex:1;width:100%;margin:0;gap:24px}
  .performance-flat .purchases,.performance-flat .sales{flex-shrink:0}
@@ -103,6 +104,12 @@
  .performance-flat td{height:32px}
  .performance-flat .sales{margin-top:auto;padding-top:24px}
  .performance-flat .flat-analytics{margin-top:24px}
- .performance-flat .weekly-bars{height:clamp(90px,calc(100dvh - 720px),150px)}
+ .performance-flat .weekly-bars{height:clamp(60px,calc(100dvh - 760px),150px)}
  .performance-flat .revenue-summary{margin-top:28px;padding-bottom:0}
+}
+
+/* Match the navigation icon inset without changing the right pane divider. */
+@media(min-width:1200px) and (max-width:1699px) and (max-height:1050px){
+ .performance-flat{padding-left:23px}
+ .performance-flat .performance-top::after,.performance-flat .sales::before{left:-23px}
 }
