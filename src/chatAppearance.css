@@ -1,0 +1,4 @@
+/* Isolated trial: removing this import or selecting 'bubbles' restores prior styles. */
+.chat[data-chat-appearance="open"] .message.user>div{background:#E9ECEF}
+.chat[data-chat-appearance="open"] .message.assistant{width:100%;max-width:100%}
+.chat[data-chat-appearance="open"] .message.assistant>div{background:transparent;border:0;border-radius:0;padding:0 4px;color:#202B33}

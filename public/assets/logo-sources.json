@@ -1,0 +1,28 @@
+[
+  {
+    "file": "ugmonk.png",
+    "source": "https://ugmonk.com/cdn/shop/files/ugmonk-logo-1000_049acf69-2410-4ebe-ba63-a576142eeb51.png?width=600",
+    "page": "https://ugmonk.com"
+  },
+  {
+    "file": "kaden-kai.png",
+    "source": "https://kadenandkai.com/cdn/shop/files/2025_Kaden_and_Kai_Name_white_logo.png?width=600",
+    "page": "https://kadenandkai.com"
+  },
+  {
+    "file": "miik.png",
+    "source": "https://www.miik.ca/cdn/shop/files/miik-logo-transparent.png?width=600",
+    "page": "https://miik.ca"
+  },
+  {
+    "file": "black-blocks.png",
+    "source": "https://blackblocksgame.com/cdn/shop/files/4E2E7A01-AAFF-4D13-91CB-B40320678EEA_1-removebg-preview.png?width=600",
+    "page": "https://blackblocksgame.com"
+  },
+  {
+    "file": "blume.png",
+    "source": "https://www.blume.com/cdn/shop/files/blume-logo-1-inverse.png?v=1774092865&width=600",
+    "page": "https://www.blume.com",
+    "note": "User confirmed Blume skincare. Requested selector domain blume.ca retained."
+  }
+]

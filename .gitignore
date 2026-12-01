@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+.pnpm-store/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Local credentials and machine files
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# Deployment archives and local QA screenshots
+*.zip
+qa/*.png
+qa/*.jpg
+qa/*.jpeg
+qa/*.webp
+qa/font-audit.json
+qa/font-audit-updated.json

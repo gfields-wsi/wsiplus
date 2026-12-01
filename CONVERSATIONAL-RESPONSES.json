@@ -1,0 +1,1807 @@
+[
+  {
+    "id": "R001",
+    "trigger": "Stop running task",
+    "text": "I’ve stopped the task. Your progress is still here, and I’m ready when you need me.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R002",
+    "trigger": "Stop with no running task",
+    "text": "There’s no task running for {{1}}. I’m ready for our next task.",
+    "variables": [
+      "selected website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R003",
+    "trigger": "Decline or prohibit an audit",
+    "text": "Understood. I won’t start an audit.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R004",
+    "trigger": "Decline an offer",
+    "text": "No problem. I’m here when you need me.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R005",
+    "trigger": "Customer still unresolved after an acknowledgement",
+    "text": "I have {{1}} selected. I still need to identify the customer mentioned in your request so I use the right site.",
+    "variables": [
+      "selected website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R006",
+    "trigger": "Acknowledgement with no pending task",
+    "text": "I’m ready to help. What result would you like?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R007",
+    "trigger": "Small talk / readiness",
+    "text": "I’m here and ready to help. I hope your day is going well.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R008",
+    "trigger": "Participant says they are well",
+    "text": "Good to hear! I’m ready whenever you are.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R009",
+    "trigger": "Assistant identity",
+    "text": "I’m WSI+, your digital marketing assistant. I can help you work through questions and tasks.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R010",
+    "trigger": "Capabilities",
+    "text": "I can guide us through an SEO audit, prospecting, outbound marketing, adding account context, and account summaries.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R011",
+    "trigger": "General help request",
+    "text": "Of course. How can I help?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R012",
+    "trigger": "General help request, alternative matching path",
+    "text": "Of course. How can I help?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R013",
+    "trigger": "Repeat with no earlier task",
+    "text": "Certainly. Can you remind me which task I should repeat?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R014",
+    "trigger": "SEO explanation fallback",
+    "text": "SEO means search engine optimization. It helps search engines understand your pages so people can find useful content through search.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R015",
+    "trigger": "Audit duration",
+    "text": "The audit takes about 21 seconds. I’ll show its progress and bring up the report when it’s ready.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R016",
+    "trigger": "Audit scope explanation",
+    "text": "An SEO audit brings together checks of crawling, analytics, site health, content, links, authority, and benchmarks. I can guide us through that workflow.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R017",
+    "trigger": "Actual audit progress",
+    "text": "I’m reviewing {{3}}. We’re on step {{1}} of {{2}}: {{4}}.",
+    "variables": [
+      "current step number",
+      "total steps",
+      "audit website",
+      "current stage name"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R018",
+    "trigger": "Audit completed",
+    "text": "The audit for {{1}} is complete. The SEO Audit Report is ready to open, share, or download in this conversation.",
+    "variables": [
+      "audit website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R019",
+    "trigger": "Audit stopped",
+    "text": "The audit for {{1}} has stopped. Your progress is still here, and we can begin a new task when you’re ready.",
+    "variables": [
+      "audit website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R020",
+    "trigger": "Progress request with no task",
+    "text": "There’s no task running for {{1}}. I’m ready for our next task.",
+    "variables": [
+      "selected website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R021",
+    "trigger": "Unavailable tool",
+    "text": "Unfortunately, that tool isn’t yet available. Can I help in any other way?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R023",
+    "trigger": "Relevant search/traffic concern; confirmation required",
+    "text": "We can use an SEO audit to review those areas for {{1}}. I can start it now if you’d like.",
+    "variables": [
+      "proposed audit website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R024",
+    "trigger": "Broad website improvement goal",
+    "text": "We can start with one goal and build from there. What would you like to achieve?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R026",
+    "trigger": "Unclear informational request",
+    "text": "I think I might have misunderstood. Can you maybe ask that in a different way?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R027",
+    "trigger": "Broad SEO help; confirmation required",
+    "text": "I can help with SEO for {{1}}. What would you like to achieve?",
+    "variables": [
+      "proposed audit website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R028",
+    "trigger": "Unclear acknowledgement",
+    "text": "Sure thing. For which task?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R029",
+    "trigger": "Unrecognised message",
+    "text": "I haven’t quite understood “{{1}}”. What would a useful result look like?",
+    "variables": [
+      "participant message, truncated to100characters"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R031",
+    "trigger": "Negative audit request (parser)",
+    "text": "I haven’t started another audit.",
+    "variables": [],
+    "source": "src/audit.ts"
+  },
+  {
+    "id": "R033",
+    "trigger": "Unclear task (parser)",
+    "text": "I’m ready to help with the next task.",
+    "variables": [],
+    "source": "src/audit.ts"
+  },
+  {
+    "id": "R034",
+    "trigger": "Navigation tool not yet available",
+    "text": "Unfortunately, {{1}} isn’t yet available. Can I help in any other way?",
+    "variables": [
+      "chosen tool name"
+    ],
+    "source": "src/App.tsx"
+  },
+  {
+    "id": "R035",
+    "trigger": "Greeting, first variant",
+    "text": "Hi! What are we working on today?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R036",
+    "trigger": "Greeting, second variant",
+    "text": "Hello! I’m ready to help.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R037",
+    "trigger": "Greeting, third variant",
+    "text": "Hi there! I’m here whenever you’re ready.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R038",
+    "trigger": "Acknowledgement, first variant",
+    "text": "You’re welcome. I’m glad I could help.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R039",
+    "trigger": "Acknowledgement, second variant",
+    "text": "Happy to help.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R043",
+    "trigger": "Uncertainty or exploration without a specific task",
+    "text": "No problem. We can take things at your pace.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R044",
+    "trigger": "Starting a single audit",
+    "text": "On it! I’m starting the SEO audit for {{1}} now. I’ll bring up the report when it’s ready.",
+    "variables": [
+      "audit website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R045",
+    "trigger": "Starting multiple audits",
+    "text": "On it! I’m starting a separate SEO audit for each site. I’ll bring up each report when it’s ready.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R046",
+    "trigger": "Website or customer mentioned without a task",
+    "text": "We can focus on {{1}}. Would you like me to run an SEO audit?",
+    "variables": [
+      "mentioned website or customer"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R047",
+    "trigger": "First unrecognised input",
+    "text": "I may have missed what you meant. Could you say it another way?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R048",
+    "trigger": "Repeated unrecognised input",
+    "text": "I’m still having trouble following. What would you like to achieve?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R049",
+    "trigger": "External account or live-data boundary",
+    "text": "I can’t connect to external accounts or retrieve live data from Google Analytics, Search Console, Ads, or a CRM here. If you share the figures you’re looking at, we can work through what they mean together.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R050",
+    "trigger": "Out-of-domain request",
+    "text": "That’s outside what I can help with as a digital marketing assistant. I can help with marketing questions and planning.",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R051",
+    "trigger": "Contextual question after a partial SEO-topic match",
+    "text": "Is there a specific page on {{1}} you have in mind?",
+    "variables": [
+      "active or mentioned website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R052",
+    "trigger": "Appreciation or positive conversational feedback",
+    "text": "I’m glad I could help. Thank you for saying so!",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R053",
+    "trigger": "Requested audit type is unavailable",
+    "text": "Unfortunately, the {{1}} tool isn’t yet available. Can I help in any other way?",
+    "variables": [
+      "requested audit tool name"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R054",
+    "trigger": "Short follow-up without a resolvable topic",
+    "text": "Which part would you like me to explain?",
+    "variables": [],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R055",
+    "trigger": "Explicit website or customer correction",
+    "text": "Got it. We’ll use {{1}}.",
+    "variables": [
+      "corrected website"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "R056",
+    "trigger": "Comparison of recently discussed topics",
+    "text": "Here’s how they differ: {{1}} {{2}}",
+    "variables": [
+      "first topic definition",
+      "second topic definition"
+    ],
+    "source": "src/conversation.ts"
+  },
+  {
+    "id": "P001-reply",
+    "trigger": "connection: Is this working? / Can you see my message? / Can you hear me?",
+    "text": "I can read your message. How can I help?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P001-followup",
+    "trigger": "connection: tell me more / what next / explain that after this topic",
+    "text": "I’m here whenever you’re ready.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P002-reply",
+    "trigger": "orientation: I’m new here. Where do I start? / How do I use this? / Show me around",
+    "text": "Welcome! You can describe what you’d like to achieve in the chat. The customer’s performance summary is on the right.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P002-followup",
+    "trigger": "orientation: tell me more / what next / explain that after this topic",
+    "text": "I’m ready to help with the first task you have in mind.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P003-reply",
+    "trigger": "prompting: What should I type? / Do I have to use special commands? / Can I talk normally?",
+    "text": "There’s no special wording to learn. A goal and, when relevant, a customer or website give us a starting point. We can work out the details together.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P003-followup",
+    "trigger": "prompting: tell me more / what next / explain that after this topic",
+    "text": "For example, “Explain conversion rate” gives us a starting point.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P004-reply",
+    "trigger": "examples: Give me some examples / What questions can I ask? / Suggest some prompts",
+    "text": "For example, “What does conversion rate mean?” gives us a starting point.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P004-followup",
+    "trigger": "examples: tell me more / what next / explain that after this topic",
+    "text": "We can begin with what matters to you.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P005-reply",
+    "trigger": "identity: Are you a real person? / Are you a bot? / Are you human?",
+    "text": "I’m WSI+, a digital marketing assistant rather than a person. I can help with questions and tasks in this workspace.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P005-followup",
+    "trigger": "identity: tell me more / what next / explain that after this topic",
+    "text": "I’d be happy to help with the next step toward your goal.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P006-reply",
+    "trigger": "memory: Will you remember this? / Is my chat saved? / Do you remember me?",
+    "text": "I remember our conversation during this session. Refreshing the page, resetting the workspace, or opening a new session clears it, including any questions awaiting an answer.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P006-followup",
+    "trigger": "memory: tell me more / what next / explain that after this topic",
+    "text": "Our chat history isn’t saved in browser storage or sent to an LLM service.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P007-reply",
+    "trigger": "privacy: Where do my messages go? / Do you send my chat to an API? / Is this private?",
+    "text": "Our chat runs in your browser and isn’t sent to an LLM service. Refreshing clears the conversation. Passwords and sensitive customer details aren’t needed here.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P007-followup",
+    "trigger": "privacy: tell me more / what next / explain that after this topic",
+    "text": "Reports and other links may open external pages, which have their own privacy practices.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P008-reply",
+    "trigger": "stop-help: How do I stop a task? / Can I pause and resume? / How can I cancel an audit?",
+    "text": "The square Stop button or the message “stop” ends a running task. We can start a new task whenever you’re ready.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P008-followup",
+    "trigger": "stop-help: tell me more / what next / explain that after this topic",
+    "text": "The stopped audit stays in our conversation, but it won’t produce a report.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P009-reply",
+    "trigger": "reset-help: How do I reset this? / Can we start over? / Clear the conversation",
+    "text": "Refreshing the page starts a fresh session. Settings also has a Reset demo option. Both clear our conversation, task history, and unanswered questions.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P009-followup",
+    "trigger": "reset-help: tell me more / what next / explain that after this topic",
+    "text": "The new session begins with Pela Case selected.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P010-reply",
+    "trigger": "repair: That is not what I meant / You misunderstood me / That makes no sense",
+    "text": "Thanks for letting me know. What did you mean?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P010-followup",
+    "trigger": "repair: tell me more / what next / explain that after this topic",
+    "text": "I may have misunderstood the goal. Could you rephrase it for me?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P011-reply",
+    "trigger": "limitations: Can you change my website? / Can you publish the fixes? / What can’t you do?",
+    "text": "I can help you plan improvements and work through an audit. I can’t publish website changes or connect external accounts here.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P011-followup",
+    "trigger": "limitations: tell me more / what next / explain that after this topic",
+    "text": "What would you like us to work on?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P012-reply",
+    "trigger": "audit-value: Is an SEO audit worth it? / What would you review on pelacase.com? / What does checking Miik involve?",
+    "text": "An audit helps us review crawling, analytics, site health, content, links, authority, and benchmarks.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P013-reply",
+    "trigger": "seo-definition: What’s SEO? / What does SEO mean? / Explain search engine optimization",
+    "text": "SEO means search engine optimization: helping search engines understand our pages so people can find useful content through search.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P013-followup",
+    "trigger": "seo-definition: tell me more / what next / explain that after this topic",
+    "text": "We can think about it in three parts: accessible pages, useful content, and a clear site structure.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P014-reply",
+    "trigger": "rankings: How can I improve my rankings? / How do we rank higher on Google? / Can you guarantee first place?",
+    "text": "We can work on useful content, accessible pages, and clear navigation, but no one can guarantee a Google ranking. Which page matters most to you?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P014-followup",
+    "trigger": "rankings: tell me more / what next / explain that after this topic",
+    "text": "The audience and search query give us a useful starting point. We can then track the page’s usefulness and search performance over time.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P015-reply",
+    "trigger": "seo-timing: How long until SEO works? / When will rankings improve? / How quickly will Google see changes?",
+    "text": "SEO changes take time to appear in search results, and there’s no fixed timeline. We can record what changed and compare results over time.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P015-followup",
+    "trigger": "seo-timing: tell me more / what next / explain that after this topic",
+    "text": "What changed?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P016-reply",
+    "trigger": "traffic-diagnosis: Why did my traffic fall yesterday? / What changed in my traffic? / Why am I losing organic visitors?",
+    "text": "We can investigate together, but I’d need the underlying data to identify a cause. Let’s compare dates, channels, pages, and queries, then check tracking and indexing. When did the drop begin?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P016-followup",
+    "trigger": "traffic-diagnosis: tell me more / what next / explain that after this topic",
+    "text": "Comparing similar periods and separating search clicks from website sessions can help us distinguish changes in demand, visibility, and tracking.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P017-reply",
+    "trigger": "search-console: What is Google Search Console? / How is Search Console different from Analytics? / Where can I see search queries?",
+    "text": "Search Console shows how your site appears in Google Search, including queries, clicks, impressions, and indexing. Analytics shows what visitors do on your site. Both can help us understand performance.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P017-followup",
+    "trigger": "search-console: tell me more / what next / explain that after this topic",
+    "text": "A page and date range in Search Console help us investigate search questions. Analytics helps with on-site activity and conversions.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P018-reply",
+    "trigger": "robots-sitemap: Do I need robots.txt or a sitemap? / Is robots.txt a sitemap? / What is the difference between robots and sitemaps?",
+    "text": "They serve different purposes: robots.txt gives crawlers instructions about fetching URLs; a sitemap helps them discover important URLs. Neither guarantees indexing.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P018-followup",
+    "trigger": "robots-sitemap: tell me more / what next / explain that after this topic",
+    "text": "A page blocked from crawling can still be listed in search. Removing a page from results needs an appropriate indexing or access-control approach.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P019-reply",
+    "trigger": "robots: What is robots.txt? / Does robots.txt hide a page from Google? / How do crawlers use robots.txt?",
+    "text": "robots.txt manages crawler access to URLs. It isn’t a reliable way to hide a page from search results or protect private content.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P019-followup",
+    "trigger": "robots: tell me more / what next / explain that after this topic",
+    "text": "Private content needs access controls. A noindex rule is different from a robots.txt crawl block.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P020-reply",
+    "trigger": "sitemap: What is an XML sitemap? / Do sitemaps guarantee indexing? / How do I submit a sitemap?",
+    "text": "A sitemap lists important URLs to help search engines discover them. It can be useful for large or hard-to-discover sites, but it doesn’t guarantee crawling, indexing, or rankings.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P020-followup",
+    "trigger": "sitemap: tell me more / what next / explain that after this topic",
+    "text": "A sitemap works best when it contains the URLs we want indexed. Search Console provides submission and monitoring tools.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P021-reply",
+    "trigger": "canonical: Is a canonical the same as a redirect? / What is a canonical URL? / What should I do about duplicate URLs?",
+    "text": "A canonical indicates a preferred URL among similar pages; a redirect sends people and crawlers to another URL. They aren’t interchangeable, and Google may choose a different canonical.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P021-followup",
+    "trigger": "canonical: tell me more / what next / explain that after this topic",
+    "text": "We should decide whether duplicate URLs need to remain accessible before choosing a canonical or redirect.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P022-reply",
+    "trigger": "indexing: Why isn’t my site on Google? / What is indexing? / My pages are not indexed",
+    "text": "Crawling means discovering or fetching a page. Indexing means deciding whether to include it in the search index. We can use URL Inspection to check access, indexing rules, and Google’s reported status.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P022-followup",
+    "trigger": "indexing: tell me more / what next / explain that after this topic",
+    "text": "Which URL is missing? Even if Google can crawl a page, indexing isn’t guaranteed.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P023-reply",
+    "trigger": "backlinks: Should I buy backlinks? / What are backlinks? / How do I build links?",
+    "text": "Backlinks are links from other sites. Useful content and legitimate relationships can attract them. Buying links to manipulate rankings can violate Google’s spam policies.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P023-followup",
+    "trigger": "backlinks: tell me more / what next / explain that after this topic",
+    "text": "We can start by identifying resources our audience would genuinely want to reference.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P024-reply",
+    "trigger": "speed: What are Core Web Vitals? / Why is my website slow? / What do LCP INP and CLS mean?",
+    "text": "Core Web Vitals measure loading, responsiveness, and visual stability: LCP, INP, and CLS. Let’s look at real-user measurements, where available, before choosing fixes.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P024-followup",
+    "trigger": "speed: tell me more / what next / explain that after this topic",
+    "text": "Which page feels slow? Good scores can improve the experience, but they don’t guarantee search rankings.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P025-reply",
+    "trigger": "titles: How do I write page titles? / What is an SEO title tag? / Why did Google change my title?",
+    "text": "A clear, concise title helps describe a page. Distinct pages benefit from distinct titles without keyword stuffing. Google may still display a different title in search.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P025-followup",
+    "trigger": "titles: tell me more / what next / explain that after this topic",
+    "text": "What does the page offer its intended audience?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P026-reply",
+    "trigger": "descriptions: What is a meta description? / How do I write search snippets? / Does Google always use my description?",
+    "text": "A meta description summarises a page. Google may use it in search results, but the snippet can change with the query. A specific, helpful description gives readers a clearer idea of the page.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P026-followup",
+    "trigger": "descriptions: tell me more / what next / explain that after this topic",
+    "text": "Let’s describe the page’s value in plain language, without a list of repeated keywords.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P027-reply",
+    "trigger": "keywords: How do I choose keywords? / What is search intent? / How many keywords should I repeat?",
+    "text": "Your audience’s questions and language give us a starting point. Relevant topics and clear answers are more useful than unnecessary keyword repetition.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P027-followup",
+    "trigger": "keywords: tell me more / what next / explain that after this topic",
+    "text": "Which product would you like us to focus on?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P028-reply",
+    "trigger": "local: How do I improve local SEO? / How do I show up on Google Maps? / What is Google Business Profile?",
+    "text": "Let’s keep your Business Profile accurate and your location details clear on the website. Which location would you like us to focus on?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P028-followup",
+    "trigger": "local: tell me more / what next / explain that after this topic",
+    "text": "Local results depend on relevance, distance, and prominence. We can improve business information, but we can’t control a searcher’s location.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P029-reply",
+    "trigger": "seo-plan: How can I improve SEO? / What should we fix first for SEO? / Can you give me an SEO checklist?",
+    "text": "Let’s check access and indexing first, followed by useful content and clear navigation. Which website should we focus on?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P029-followup",
+    "trigger": "seo-plan: tell me more / what next / explain that after this topic",
+    "text": "We should confirm each issue before making changes, then check whether those changes helped.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P030-reply",
+    "trigger": "marketing-goal: How do I make a digital marketing plan? / What should my marketing strategy be? / Which marketing channel should I choose?",
+    "text": "Let’s start with the result you want. Then we can work through the audience, offer, budget, timeframe, and channels. What matters most right now?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P030-followup",
+    "trigger": "marketing-goal: tell me more / what next / explain that after this topic",
+    "text": "A focused plan links one audience and offer to a measurable result. We don’t need every channel at once.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P031-reply",
+    "trigger": "paid-organic: What is paid versus organic traffic? / Is SEO the same as PPC? / Should I use ads or SEO?",
+    "text": "Paid traffic comes from advertising; organic search traffic comes from unpaid search results. Their costs, timelines, and measurement differ. What’s your goal?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P031-followup",
+    "trigger": "paid-organic: tell me more / what next / explain that after this topic",
+    "text": "We can compare the outcomes of each channel. Clicks alone don’t tell us its business value.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P032-reply",
+    "trigger": "ctr: What does CTR mean? / How is click-through rate calculated? / Is a 2% CTR good?",
+    "text": "CTR is clicks divided by impressions, expressed as a percentage. Whether it’s good depends on the channel, audience, and placement; there isn’t one universal benchmark.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P032-followup",
+    "trigger": "ctr: tell me more / what next / explain that after this topic",
+    "text": "For example: 20 clicks ÷ 1,000 impressions = 2% CTR.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P033-reply",
+    "trigger": "cpc: What is CPC? / How do I calculate cost per click? / Why is CPC different from CPA?",
+    "text": "Average CPC is total click cost divided by clicks. CPA measures cost per conversion, so the two answer different questions.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P033-followup",
+    "trigger": "cpc: tell me more / what next / explain that after this topic",
+    "text": "A lower CPC isn’t automatically better if those clicks don’t support our goal.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P034-reply",
+    "trigger": "roas: What is ROAS? / Is ROAS the same as ROI? / How do I calculate return on ad spend?",
+    "text": "ROAS compares attributed revenue with ad spend. ROI measures profit relative to the relevant costs. Neither tells the whole story without reliable attribution and a defined period.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P034-followup",
+    "trigger": "roas: tell me more / what next / explain that after this topic",
+    "text": "For example, $500 in attributed revenue from $100 in ad spend is 5× ROAS. That figure doesn’t show profit.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P035-reply",
+    "trigger": "cpa: What is CPA? / What does customer acquisition cost mean? / How much does a lead cost?",
+    "text": "CPA is advertising cost divided by measured conversions. Customer acquisition cost can include wider sales and marketing expenses. Let’s first define the result we want to measure.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P035-followup",
+    "trigger": "cpa: tell me more / what next / explain that after this topic",
+    "text": "Which outcome are we measuring?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P036-reply",
+    "trigger": "conversions: What is a conversion? / Why do clicks not become sales? / How do I improve conversion rate?",
+    "text": "A conversion is a useful action, such as a purchase or enquiry. Let’s check that tracking works and agree on the action we want, then look at where people leave.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P036-followup",
+    "trigger": "conversions: tell me more / what next / explain that after this topic",
+    "text": "Which action would you like to improve?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P037-reply",
+    "trigger": "measurement: What is the difference between sessions and users? / What are clicks and impressions? / What should I measure?",
+    "text": "Sessions group visits or interactions; users estimate distinct visitors. Impressions count appearances, and clicks count selections. Let’s choose the result we care about, then the measures that explain it.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P037-followup",
+    "trigger": "measurement: tell me more / what next / explain that after this topic",
+    "text": "Which report are we looking at? Different tools can define these measures differently.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P038-reply",
+    "trigger": "email: Can you help with email marketing? / How do I improve email campaigns? / What should I put in a newsletter?",
+    "text": "Let’s build the email around one useful message and a clear next step. Who will receive it?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P038-followup",
+    "trigger": "email: tell me more / what next / explain that after this topic",
+    "text": "We can plan the email here. I can’t send campaigns or access your mailing list.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P039-reply",
+    "trigger": "social: How should I use social media? / Can you create an Instagram campaign? / What should I post on LinkedIn?",
+    "text": "Let’s start with the audience and platform. What would you like the post to achieve?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P039-followup",
+    "trigger": "social: tell me more / what next / explain that after this topic",
+    "text": "We can plan the campaign here. I can’t publish posts or access your social accounts.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P040-reply",
+    "trigger": "content: Help me write a blog post / Can you draft marketing copy? / How do I make a content plan?",
+    "text": "Let’s shape the content together. Who is it for?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P040-followup",
+    "trigger": "content: tell me more / what next / explain that after this topic",
+    "text": "With a topic and a few key points, I can help us consider a suitable structure.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P041-reply",
+    "trigger": "leads: How do I get more leads? / How do I find new customers? / What is lead generation?",
+    "text": "Let’s define the ideal customer and a relevant offer, then decide what makes a lead worthwhile. Which audience should we focus on?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P041-followup",
+    "trigger": "leads: tell me more / what next / explain that after this topic",
+    "text": "We can explore the prospecting tool. I can’t retrieve contact lists or send outreach here.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P042-reply",
+    "trigger": "competitors: Can you compare us with competitors? / How do I do competitor research? / Who is outranking my business?",
+    "text": "We can compare audiences, offers, content, and search visibility. Which business should we focus on? I haven’t retrieved current competitor data.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P042-followup",
+    "trigger": "competitors: tell me more / what next / explain that after this topic",
+    "text": "We can assess comparable pages using the same measures.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P043-reply",
+    "trigger": "prospecting-request: Help me find prospects for a design agency",
+    "text": "The full prospecting tool isn’t yet available. We can still work through an ideal customer profile and a relevant offer. Which audience would you like us to focus on?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P043-followup",
+    "trigger": "prospecting-request: tell me more / what next / explain that after this topic",
+    "text": "An audience, a problem we can solve, and a relevant offer give us a useful starting point.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P044-reply",
+    "trigger": "outbound-planning: Can we work on outbound marketing next?",
+    "text": "The automated outbound tools aren’t yet available. We can work through the audience, message, and campaign plan together. What kind of outreach do you have in mind?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P044-followup",
+    "trigger": "outbound-planning: tell me more / what next / explain that after this topic",
+    "text": "We can begin with the people we want to reach and one useful message. I can’t send outreach or retrieve contact lists here.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P045-reply",
+    "trigger": "account-summary-request: Give me a summary of this account",
+    "text": "Full account summaries aren’t yet available. The customer’s performance snapshot is on the right.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P045-followup",
+    "trigger": "account-summary-request: tell me more / what next / explain that after this topic",
+    "text": "We can also work through a specific marketing question about this customer.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P046-reply",
+    "trigger": "account-context-request: What's the context on Miik?",
+    "text": "Account context summaries aren’t yet available. We can work through your marketing goal for this customer together.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P046-followup",
+    "trigger": "account-context-request: tell me more / what next / explain that after this topic",
+    "text": "What would you like us to focus on?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P047-reply",
+    "trigger": "low-search-clicks: We're getting impressions but barely any clicks",
+    "text": "We can compare impressions and clicks, then review how the page appears in search and how well it matches the query. Which page are we looking at?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P047-followup",
+    "trigger": "low-search-clicks: tell me more / what next / explain that after this topic",
+    "text": "Titles, descriptions, position, and search intent can all affect clicks. The report’s dates and queries help us narrow the possibilities.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P048-reply",
+    "trigger": "competitor-comparison: Compare our site to Acme",
+    "text": "I haven’t retrieved live competitor data. We can compare audiences, offers, content, and search positioning together. Which areas matter most to you?",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P048-followup",
+    "trigger": "competitor-comparison: tell me more / what next / explain that after this topic",
+    "text": "We can use the same questions for both sites so the comparison stays useful.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P049-reply",
+    "trigger": "structured-data: schema markup",
+    "text": "Structured data describes a page’s content in a format search engines can read. Supported markup can make a page eligible for rich results, but it doesn’t guarantee them.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P049-followup",
+    "trigger": "structured-data: tell me more / what next / explain that after this topic",
+    "text": "The page’s content and supported result type determine which markup is appropriate.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P050-reply",
+    "trigger": "crawl-explanation: What do you mean by crawling?",
+    "text": "Crawling is how a search engine discovers and fetches pages. Indexing is a separate decision about including those pages in search results.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P050-followup",
+    "trigger": "crawl-explanation: tell me more / what next / explain that after this topic",
+    "text": "We can look at internal links, sitemaps, and access rules when checking whether important pages can be discovered.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P051-reply",
+    "trigger": "audit-cadence: How often should I run an SEO audit? / Is one SEO audit enough? / When should we re-audit the site?",
+    "text": "A quarterly review can be a useful starting point, with extra checks after a redesign, migration, or unexpected traffic drop. The right schedule depends on how often the site changes.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P043"
+  },
+  {
+    "id": "P051-followup",
+    "trigger": "audit-cadence: tell me more / what next / explain that after this topic",
+    "text": "We can set a review schedule around releases and important business periods rather than treating one audit as a permanent all-clear.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P043"
+  },
+  {
+    "id": "P052-reply",
+    "trigger": "audit-priorities: What should I fix first from the audit? / How do I prioritize audit issues? / What are the biggest quick wins?",
+    "text": "We can prioritise confirmed problems affecting important pages, especially access, indexing, and server errors. Broken internal links and unclear or slow key pages can come next. Is there a particular issue from the report you’d like us to work through?",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P044"
+  },
+  {
+    "id": "P052-followup",
+    "trigger": "audit-priorities: tell me more / what next / explain that after this topic",
+    "text": "The page’s importance, the evidence, and the effort involved help us decide what deserves attention first.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P044"
+  },
+  {
+    "id": "P053-reply",
+    "trigger": "audit-site-impact: Will running an audit break or slow down my website? / Does an SEO audit change anything on our site?",
+    "text": "The audit won’t edit your pages or change your settings. Visitors can continue using the site while it runs.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P045"
+  },
+  {
+    "id": "P053-followup",
+    "trigger": "audit-site-impact: tell me more / what next / explain that after this topic",
+    "text": "Any changes to the website would be a separate task. The report itself doesn’t apply fixes.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P045"
+  },
+  {
+    "id": "P054-reply",
+    "trigger": "small-site-audit: Do small websites really need an SEO audit? / We only have 10 pages, is an audit worth it?",
+    "text": "Small sites can still have indexing blocks, broken redirects, or pages that are difficult to use. An audit can help organise those checks, even when there are only a few pages.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P046"
+  },
+  {
+    "id": "P054-followup",
+    "trigger": "small-site-audit: tell me more / what next / explain that after this topic",
+    "text": "The pages that matter to your visitors deserve attention first. A small page count doesn’t rule out an important issue.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P046"
+  },
+  {
+    "id": "P055-reply",
+    "trigger": "audit-score-differences: Why does this score differ from another SEO tool? / Another tool gave us a different health score",
+    "text": "Tools can crawl different URLs and use different scoring rules, so their health scores aren’t directly comparable. We can focus on the actual issues and affected pages rather than trying to make every score match. Which issue are you comparing?",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P047"
+  },
+  {
+    "id": "P055-followup",
+    "trigger": "audit-score-differences: tell me more / what next / explain that after this topic",
+    "text": "A finding supported by an affected URL and reproducible evidence is more useful than a score alone.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P047"
+  },
+  {
+    "id": "P056-reply",
+    "trigger": "broken-links: How do I fix broken links? / Our audit found 404 errors, what should we do? / Are 404 pages bad for SEO?",
+    "text": "A broken internal link can leave visitors at a dead end. A permanent redirect can help when there’s a genuinely equivalent replacement. If a page is gone without a replacement, a 404 or 410 can be appropriate, with internal links updated. Which URLs are involved?",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P048"
+  },
+  {
+    "id": "P056-followup",
+    "trigger": "broken-links: tell me more / what next / explain that after this topic",
+    "text": "An unrelated redirect, such as sending every missing page to the homepage, can confuse visitors and be treated as a soft 404.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P048"
+  },
+  {
+    "id": "P057-reply",
+    "trigger": "redirect-chains: What is a redirect chain? / Why do redirect loops matter? / How many redirects is too many?",
+    "text": "A redirect chain passes through several URLs before reaching the destination. A loop never reaches it. We can usually simplify a chain by pointing directly to the intended final page; a permanent move commonly uses a 301 or 308.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P049"
+  },
+  {
+    "id": "P057-followup",
+    "trigger": "redirect-chains: tell me more / what next / explain that after this topic",
+    "text": "Shorter chains reduce extra requests and make troubleshooting easier. A loop needs correcting so the destination can be reached.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P049"
+  },
+  {
+    "id": "P058-reply",
+    "trigger": "orphan-pages: What are orphan pages? / Why does the audit say we have unlinked pages?",
+    "text": "Orphan pages have no internal links leading to them. Relevant links from navigation, category pages, or related content can help visitors and crawlers discover them.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P050"
+  },
+  {
+    "id": "P058-followup",
+    "trigger": "orphan-pages: tell me more / what next / explain that after this topic",
+    "text": "A sitemap can help discovery too, but it doesn’t replace useful links between pages.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P050"
+  },
+  {
+    "id": "P059-reply",
+    "trigger": "accidental-noindex: What does accidental noindex mean? / We just launched our redesigned site and traffic vanished / Our staging settings carried over",
+    "text": "A leftover noindex rule or staging restriction is one possibility after a launch, though it isn’t a diagnosis. We can check the live page’s rules and Search Console’s URL Inspection. A robots.txt block and noindex do different jobs.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P051"
+  },
+  {
+    "id": "P059-followup",
+    "trigger": "accidental-noindex: tell me more / what next / explain that after this topic",
+    "text": "Google needs to be able to crawl a page to see its noindex instruction. The live response and rendered page help us check what is actually being served.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P051"
+  },
+  {
+    "id": "P060-reply",
+    "trigger": "http-status-codes: What do 301, 404, and 500 errors mean in an audit? / What is a 5xx server error?",
+    "text": "200 means the request succeeded. A 301 is a permanent redirect, 404 means not found, 410 means gone, and 5xx indicates a server error. Persistent server errors on important pages deserve attention; a valid redirect or a genuinely removed page isn’t automatically a fault.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P052"
+  },
+  {
+    "id": "P060-followup",
+    "trigger": "http-status-codes: tell me more / what next / explain that after this topic",
+    "text": "A 200 response doesn’t guarantee indexing. What the page contains and whether it can be processed still matter.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P052"
+  },
+  {
+    "id": "P061-reply",
+    "trigger": "https-mixed-content: What is mixed content? / Why is HTTPS part of an SEO audit? / Our site shows a not secure warning",
+    "text": "HTTPS protects the connection. Mixed content occurs when an HTTPS page requests resources over HTTP; browsers may upgrade or block those requests. We can identify the affected resources and check whether secure versions are available.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P053"
+  },
+  {
+    "id": "P061-followup",
+    "trigger": "https-mixed-content: tell me more / what next / explain that after this topic",
+    "text": "A browser’s security and network panels can help distinguish an insecure resource from a certificate or connection problem.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P053"
+  },
+  {
+    "id": "P062-reply",
+    "trigger": "javascript-rendering: Can Google read JavaScript websites? / Why is Google missing content loaded by JavaScript?",
+    "text": "Google can render JavaScript, but essential content and links need to be accessible without a user interaction. We can compare the rendered page with what Search Console’s inspection tools can access.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P054"
+  },
+  {
+    "id": "P062-followup",
+    "trigger": "javascript-rendering: tell me more / what next / explain that after this topic",
+    "text": "Scripts, resources, or interaction-dependent content can affect what is visible to a crawler. A rendered-page check helps us investigate rather than guess.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P054"
+  },
+  {
+    "id": "P063-reply",
+    "trigger": "thin-content: What is thin content? / How do I fix pages with low word count?",
+    "text": "Thin content offers little useful information for its purpose. Word count alone doesn’t tell us whether a page is helpful. Clear answers, useful examples, or a better focus may help; overlapping pages may be worth reviewing together.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P055"
+  },
+  {
+    "id": "P063-followup",
+    "trigger": "thin-content: tell me more / what next / explain that after this topic",
+    "text": "We can assess what a visitor needs from the page before deciding whether to expand, combine, or remove anything.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P055"
+  },
+  {
+    "id": "P064-reply",
+    "trigger": "duplicate-content-help: How do I fix duplicate content? / Is duplicate content a Google penalty?",
+    "text": "Ordinary duplicate content isn’t automatically a spam penalty. For similar URLs, we can consider a canonical when both must stay accessible, or a permanent redirect when an extra URL is no longer needed. The appropriate choice depends on the pages.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P056"
+  },
+  {
+    "id": "P064-followup",
+    "trigger": "duplicate-content-help: tell me more / what next / explain that after this topic",
+    "text": "A canonical is a preference signal; a redirect moves people and crawlers. We can choose based on whether both URLs still serve a purpose.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P056"
+  },
+  {
+    "id": "P065-reply",
+    "trigger": "keyword-cannibalization: What is keyword cannibalization? / Why are two of my pages competing for the same search?",
+    "text": "Multiple pages can answer the same search intent, but that doesn’t automatically mean they are harming each other. We can compare their purpose, queries, and performance before deciding whether to combine them or give each a distinct focus.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P057"
+  },
+  {
+    "id": "P065-followup",
+    "trigger": "keyword-cannibalization: tell me more / what next / explain that after this topic",
+    "text": "Pages serving different needs can coexist. Search Console’s page and query data can help us understand whether the overlap is useful or confusing.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P057"
+  },
+  {
+    "id": "P066-reply",
+    "trigger": "heading-hierarchy: Do H1 tags matter for SEO? / Can a page have more than one H1? / How should I structure headings?",
+    "text": "Clear headings make a page easier to follow. One descriptive main heading is a useful convention, with subheadings organised by topic. Multiple H1s aren’t automatically an SEO penalty, and heading levels shouldn’t be chosen only for font size.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P058"
+  },
+  {
+    "id": "P066-followup",
+    "trigger": "heading-hierarchy: tell me more / what next / explain that after this topic",
+    "text": "We can use headings to describe the page’s main topic and the relationship between its sections.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P058"
+  },
+  {
+    "id": "P067-reply",
+    "trigger": "image-optimization: Do images affect SEO? / What is image alt text? / How do I optimize images for search?",
+    "text": "Image size and format can affect loading, while appropriate alt text helps describe an image’s purpose. We can review dimensions, compression, and formats such as WebP or AVIF. Decorative images generally use empty alt text rather than a forced description.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P059"
+  },
+  {
+    "id": "P067-followup",
+    "trigger": "image-optimization: tell me more / what next / explain that after this topic",
+    "text": "The image’s role matters: an informative image needs an appropriate text alternative, while decoration shouldn’t add unnecessary screen-reader noise.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P059"
+  },
+  {
+    "id": "P068-reply",
+    "trigger": "internal-linking: How do internal links help SEO? / What anchor text should I use for internal links?",
+    "text": "Internal links help visitors and search engines find related pages. Relevant links and descriptive anchor text give useful context about the destination. We can focus on links that genuinely help someone continue their task.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P060"
+  },
+  {
+    "id": "P068-followup",
+    "trigger": "internal-linking: tell me more / what next / explain that after this topic",
+    "text": "A crawlable link normally uses an anchor element with an href. Its wording should make sense for the destination.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P060"
+  },
+  {
+    "id": "P069-reply",
+    "trigger": "mobile-first: What is mobile-first indexing? / Why does my desktop site look fine while mobile SEO fails?",
+    "text": "Google uses the mobile version of a site’s content for indexing and ranking. We can check that important content, links, and structured data are available on mobile too, alongside how usable the page is on a phone.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P061"
+  },
+  {
+    "id": "P069-followup",
+    "trigger": "mobile-first: tell me more / what next / explain that after this topic",
+    "text": "Missing mobile content can affect what Google indexes. A cramped button is a usability concern, but it doesn’t by itself prove a ranking problem.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P061"
+  },
+  {
+    "id": "P070-reply",
+    "trigger": "schema-audit-help: What is schema markup? / Do I need structured data for SEO? / How do I get rich snippets on Google?",
+    "text": "Schema markup is structured data describing details such as products or business information. Supported, accurate markup can make a page eligible for certain rich results. It doesn’t guarantee a richer appearance or a ranking increase.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P062"
+  },
+  {
+    "id": "P070-followup",
+    "trigger": "schema-audit-help: tell me more / what next / explain that after this topic",
+    "text": "The markup needs to match the visible page and a result type Google currently supports.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P062"
+  },
+  {
+    "id": "P071-reply",
+    "trigger": "ai-search-overviews: How do I show up in Google AI Overviews? / What is GEO or AI search optimization?",
+    "text": "GEO is often used to mean generative engine optimization. For Google’s AI search features, the usual SEO fundamentals still apply: accessible pages and helpful, reliable content. There’s no special AI schema requirement or guaranteed way to be included.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P063"
+  },
+  {
+    "id": "P071-followup",
+    "trigger": "ai-search-overviews: tell me more / what next / explain that after this topic",
+    "text": "We can focus on whether important information is accessible, clear, and useful. Inclusion in an AI answer isn’t something an audit can promise.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P063"
+  },
+  {
+    "id": "P072-reply",
+    "trigger": "vitals-thresholds: What is a good Core Web Vitals score? / What do LCP, INP, and CLS targets look like?",
+    "text": "The good thresholds are LCP at 2.5 seconds or less, INP at 200 milliseconds or less, and CLS at 0.1 or less. They’re assessed at the 75th percentile of real-user visits, with mobile and desktop considered separately.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P064"
+  },
+  {
+    "id": "P072-followup",
+    "trigger": "vitals-thresholds: tell me more / what next / explain that after this topic",
+    "text": "Field data reflects real visits; a lab test is useful for debugging but doesn’t replace that assessment. Good scores don’t guarantee rankings.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P064"
+  },
+  {
+    "id": "P073-reply",
+    "trigger": "disavow-links: Should I disavow spammy backlinks? / Our audit found weird links pointing to us, are we in trouble?",
+    "text": "Random spam links don’t automatically mean there’s a problem. Google says most sites don’t need the disavow tool. It’s generally for substantial artificial links linked to a manual action or a likely one, and using it incorrectly can harm performance.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P065"
+  },
+  {
+    "id": "P073-followup",
+    "trigger": "disavow-links: tell me more / what next / explain that after this topic",
+    "text": "We can review the evidence and any manual-action notice before considering removal or disavowal. A tool’s toxicity score alone isn’t enough.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P065"
+  },
+  {
+    "id": "P074-reply",
+    "trigger": "content-freshness: Should I delete old blog posts or update them? / Does updating old content help SEO?",
+    "text": "Updating genuinely outdated information can make a page more useful, but changing its date alone doesn’t help. Before deleting an old post, we can consider its usefulness, links, and purpose. Low traffic by itself isn’t a reason to remove it.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P066"
+  },
+  {
+    "id": "P074-followup",
+    "trigger": "content-freshness: tell me more / what next / explain that after this topic",
+    "text": "A relevant replacement may justify combining pages or redirecting a retired URL. Age alone doesn’t determine a page’s value.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P066"
+  },
+  {
+    "id": "P075-reply",
+    "trigger": "local-nap: What is NAP consistency in local SEO? / Why does our address format matter across directories?",
+    "text": "NAP means Name, Address, and Phone number. Accurate business details across your site, Business Profile, and relevant directories help people identify and contact the right business. Minor formatting differences aren’t the same as conflicting information.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P067"
+  },
+  {
+    "id": "P075-followup",
+    "trigger": "local-nap: tell me more / what next / explain that after this topic",
+    "text": "We can focus on substantive differences, such as an old address or wrong phone number, rather than punctuation alone.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P067"
+  },
+  {
+    "id": "P076-reply",
+    "trigger": "report-sharing: Can I share this SEO audit with my client or developer? / How do I export the audit report?",
+    "text": "Yes. Once an audit finishes, the SEO Audit Report card lets you open, share, or download the PDF. We can use it to discuss findings with a client or developer.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P068"
+  },
+  {
+    "id": "P076-followup",
+    "trigger": "report-sharing: tell me more / what next / explain that after this topic",
+    "text": "The report’s Share and Download buttons are beside its title. Opening the title displays the PDF.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P068"
+  },
+  {
+    "id": "P077-reply",
+    "trigger": "ai-search-crawlers: Should I block GPTBot in robots.txt?",
+    "text": "GPTBot is used for training, while OAI-SearchBot is used for ChatGPT search. Their robots.txt controls are independent. Allowing or blocking one doesn’t automatically make the same choice for the other.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P063"
+  },
+  {
+    "id": "P077-followup",
+    "trigger": "ai-search-crawlers: tell me more / what next / explain that after this topic",
+    "text": "The right setting depends on whether you want to allow training, search inclusion, or both. Other services have their own crawlers and controls.",
+    "variables": [],
+    "source": "src/expandedSeo.ts",
+    "referenceId": "P063"
+  },
+  {
+    "id": "P078-reply",
+    "trigger": "audit-scope: What is an SEO audit? / Can you explain an SEO audit? / Could you describe an SEO audit? / can you walk me through what's involved in an SEO Audit? / Could you talk me through an SEO audit? / Give me an overview of an SEO audit / How do I run an SEO audit?",
+    "text": "An SEO audit brings together checks of crawling, analytics, site health, content, links, authority, and benchmarks. It helps us organise potential issues and decide what deserves attention.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P078-followup",
+    "trigger": "audit-scope: tell me more / what next / explain that after this topic",
+    "text": "We can work through what each audit area means.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P079-reply",
+    "trigger": "audit-need: how do know if I need an SEO audit / How do I know if I need an SEO audit? / How can we tell whether we need an SEO audit? / Do I need an SEO audit?",
+    "text": "An SEO audit can be useful after a redesign or migration, an unexplained drop in search traffic, or signs that important pages aren’t appearing in search. It can also give us a baseline if the site hasn’t been reviewed recently. Those are reasons to investigate, rather than proof that something is wrong.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P079-followup",
+    "trigger": "audit-need: tell me more / what next / explain that after this topic",
+    "text": "We can consider what has changed, which pages matter most, and whether there’s a particular concern you’d like to understand.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P080-reply",
+    "trigger": "audit-duration: How long does an SEO audit take?",
+    "text": "The audit takes about 21 seconds. I’ll show its progress and bring up the report when it’s ready.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P080-followup",
+    "trigger": "audit-duration: tell me more / what next / explain that after this topic",
+    "text": "The progress card shows each stage. We can stop a running task using the square Stop button.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P081-reply",
+    "trigger": "audit-help: How can you help with an SEO audit?",
+    "text": "I can run an SEO audit for the customer or website we’re discussing, show its progress, and bring up the report. Then we can work through what the checks mean and discuss possible next steps.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P081-followup",
+    "trigger": "audit-help: tell me more / what next / explain that after this topic",
+    "text": "Naming a website in your audit request sets the target. The selected customer is the default. I’ll show progress in the chat and provide the report card when it finishes. Its controls let you open, share, or download the PDF.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P082-reply",
+    "trigger": "capabilities: What can you do to help me?",
+    "text": "I can guide us through an SEO audit, prospecting, outbound marketing, adding account context, and account summaries.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P082-followup",
+    "trigger": "capabilities: tell me more / what next / explain that after this topic",
+    "text": "For an audit, I use the customer or website you name, show progress, and bring up the report. We can also work through SEO and marketing questions here.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P083-reply",
+    "trigger": "audit-start-guide: How do I start an SEO audit? / How can I conduct an SEO audit here?",
+    "text": "You can ask me to run an SEO audit in this chat. This workflow uses the selected customer by default. Naming a website in your request sets the audit target. I’ll show progress and bring up the report when it’s ready.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P083-followup",
+    "trigger": "audit-start-guide: tell me more / what next / explain that after this topic",
+    "text": "For example, “Run an SEO audit for example.com” starts an audit for that website. The report card then lets you open, share, or download the PDF.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P084-reply",
+    "trigger": "search-diagnosis: What’s wrong with example.org? / Why aren’t my pages ranking? / Why is example.org underperforming in search? / Help me figure out why example.org isn’t getting organic clicks",
+    "text": "We can investigate search performance by reviewing crawl and indexing access, content, search queries, and the underlying traffic data. A symptom alone doesn’t establish the cause. We can work through the evidence before deciding what needs fixing.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P084-followup",
+    "trigger": "search-diagnosis: tell me more / what next / explain that after this topic",
+    "text": "The affected pages, date range, and search or analytics data help us separate a technical problem from a change in demand or measurement.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P085-reply",
+    "trigger": "search-readiness: Is example.org set up well for search? / How does example.org look from an SEO standpoint?",
+    "text": "A useful SEO baseline considers whether important pages can be crawled and indexed, whether their content answers visitor needs, and how the site performs. We would need evidence from those checks to assess the site, rather than infer its health from the domain alone.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P085-followup",
+    "trigger": "search-readiness: tell me more / what next / explain that after this topic",
+    "text": "We can discuss the checks without starting an audit automatically.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P086-reply",
+    "trigger": "search-visibility-guidance: How can we improve search visibility for Miik?",
+    "text": "We can review crawl and indexing access, useful content, clear navigation, and the search queries that matter to the business. Search Console data can help prioritise pages and measure whether changes improve visibility.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "P086-followup",
+    "trigger": "search-visibility-guidance: tell me more / what next / explain that after this topic",
+    "text": "A business goal and evidence from the important pages help us choose the next improvement.",
+    "variables": [],
+    "source": "src/promptLibrary.ts"
+  },
+  {
+    "id": "D-narrative",
+    "trigger": "Audit discussion: narrative",
+    "text": "I can help with that. Would you like me to explain what an SEO audit involves?",
+    "variables": [],
+    "namedFields": [],
+    "source": "src/auditTopic.ts"
+  },
+  {
+    "id": "D-prep",
+    "trigger": "Audit discussion: prep",
+    "text": "I can help you prepare for the client call. What would you like to achieve in the meeting?",
+    "variables": [],
+    "namedFields": [],
+    "source": "src/auditTopic.ts"
+  },
+  {
+    "id": "D-diagnostic",
+    "trigger": "Audit discussion: diagnostic",
+    "text": "We can investigate the traffic change by comparing dates, channels, pages, and tracking. That can help us distinguish a search visibility issue from a change in demand or measurement. I can help you work through the evidence.",
+    "variables": [],
+    "namedFields": [],
+    "source": "src/auditTopic.ts"
+  },
+  {
+    "id": "D-target",
+    "trigger": "Audit discussion: target",
+    "text": "Which website should I run the audit on?",
+    "variables": [],
+    "namedFields": [],
+    "source": "src/auditTopic.ts"
+  },
+  {
+    "id": "D-differentTarget",
+    "trigger": "Audit discussion: differentTarget",
+    "text": "Certainly. Which website?",
+    "variables": [],
+    "namedFields": [],
+    "source": "src/auditTopic.ts"
+  },
+  {
+    "id": "D-site",
+    "trigger": "Audit discussion: site",
+    "text": "Got it. We’re discussing the SEO audit for {site}.",
+    "variables": [],
+    "namedFields": [
+      "site"
+    ],
+    "source": "src/auditTopic.ts"
+  },
+  {
+    "id": "D-topic",
+    "trigger": "Audit discussion: topic",
+    "text": "An SEO audit reviews crawling, analytics, site health, content, links, authority, and benchmarks.",
+    "variables": [],
+    "namedFields": [],
+    "source": "src/auditTopic.ts"
+  },
+  {
+    "id": "D-choose",
+    "trigger": "Audit discussion: choose",
+    "text": "Would you like me to explain what an SEO audit involves?",
+    "variables": [],
+    "namedFields": [],
+    "source": "src/auditTopic.ts"
+  },
+  {
+    "id": "M-progress",
+    "trigger": "Report state or operation: progress",
+    "text": "I’m reviewing {site}. We’re on step {step} of {total}: {stage}.",
+    "variables": [],
+    "namedFields": [
+      "site",
+      "step",
+      "total",
+      "stage"
+    ],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-guidance",
+    "trigger": "Report state or operation: guidance",
+    "text": "Once an audit finishes, its SEO Audit Report card lets you open, share, or download the PDF.",
+    "variables": [],
+    "namedFields": [],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-missing",
+    "trigger": "Report state or operation: missing",
+    "text": "There isn’t a completed report for {site} yet.",
+    "variables": [],
+    "namedFields": [
+      "site"
+    ],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-running",
+    "trigger": "Report state or operation: running",
+    "text": "The audit for {site} is still running. I’ll bring up the report when it’s ready.",
+    "variables": [],
+    "namedFields": [
+      "site"
+    ],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-stopped",
+    "trigger": "Report state or operation: stopped",
+    "text": "The audit for {site} was stopped, so that attempt didn’t produce a report.",
+    "variables": [],
+    "namedFields": [
+      "site"
+    ],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-open",
+    "trigger": "Report state or operation: open",
+    "text": "I’m opening the completed SEO Audit Report for {site}.",
+    "variables": [],
+    "namedFields": [
+      "site"
+    ],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-download",
+    "trigger": "Report state or operation: download",
+    "text": "I’m downloading the completed SEO Audit Report for {site}.",
+    "variables": [],
+    "namedFields": [
+      "site"
+    ],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-share",
+    "trigger": "Report state or operation: share",
+    "text": "I’m opening the sharing options for the completed SEO Audit Report for {site}.",
+    "variables": [],
+    "namedFields": [
+      "site"
+    ],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-ready",
+    "trigger": "Report state or operation: ready",
+    "text": "The completed SEO Audit Report for {site} is ready to open, share, or download in this conversation.",
+    "variables": [],
+    "namedFields": [
+      "site"
+    ],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-integrity",
+    "trigger": "Report state or operation: integrity",
+    "text": "Progress is simulated, and each attempt uses the same fixed PDF report. It doesn’t run a live crawl or generate new findings for the selected site.",
+    "variables": [],
+    "namedFields": [],
+    "source": "src/reportConversation.ts"
+  },
+  {
+    "id": "M-summary",
+    "trigger": "Report state or operation: summary",
+    "text": "Report summarization isn’t available yet for {site}. The full report can be opened from its card.",
+    "variables": [],
+    "namedFields": [
+      "site"
+    ],
+    "source": "src/reportConversation.ts"
+  }
+]

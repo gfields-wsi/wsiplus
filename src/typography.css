@@ -1,0 +1,32 @@
+/* Approved type scale. Preserve visiting-agent names/counts and purchase-table typography. */
+:root{
+ --type-caption:12px;
+ --type-control:14px;
+ --type-body:16px;
+ --type-card-heading:18px;
+ --type-dialog-heading:20px;
+ --type-metric:24px;
+}
+.navigation nav button,.navigation .nav-bottom>button{font-size:18px}
+.chat .suggestions button>span{font-size:var(--type-control)}
+.chat .composer textarea{font-size:var(--type-body);line-height:24px}
+.conversation .message-author{font-size:var(--type-caption);line-height:18px}
+.audit-progress.audit-compact h2{font-size:var(--type-card-heading);line-height:26px}
+.audit-compact .audit-stage-label{font-size:var(--type-control);line-height:20px}
+.audit-overall-label{font-size:var(--type-control);line-height:20px}
+.audit-report-link{font-size:var(--type-card-heading);line-height:26px}
+.audit-complete .audit-site{font-size:var(--type-control);line-height:20px}
+.performance .section-heading h2{font-size:var(--type-body);line-height:24px}
+.performance .card-title{font-size:var(--type-control);line-height:20px}
+.performance .bars>div>span{font-size:var(--type-caption);line-height:18px}
+.performance .revenue-value{font-size:var(--type-metric)}
+.performance .revenue-metric .metric-change{font-size:var(--type-caption);line-height:18px}
+.profile-flyout li{font-size:var(--type-control)}
+dialog .dialog-heading h2{font-size:var(--type-dialog-heading);line-height:26px}
+dialog p{font-size:var(--type-control);line-height:20px}
+dialog .plan-badge{font-size:var(--type-caption);line-height:18px}
+dialog p.muted{font-size:var(--type-caption)!important;line-height:18px}
+dialog .setting-row>span{font-size:var(--type-control);line-height:20px}
+dialog .reset-button{font-size:var(--type-control);line-height:20px}
+dialog .account-panel>strong{font-size:var(--type-card-heading);line-height:26px}
+dialog .account-panel>span{font-size:var(--type-control);line-height:20px}

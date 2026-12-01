@@ -1,0 +1,9 @@
+# Keep supplied binary assets unchanged across platforms.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.woff binary
+*.woff2 binary

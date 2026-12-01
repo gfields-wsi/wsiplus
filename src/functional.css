@@ -1,0 +1,99 @@
+/* Simulated audit and account flyout, scaled from the supplied reference artwork. */
+[aria-disabled="true"]{cursor:default}.navigation nav [aria-disabled="true"]:hover,.suggestions [aria-disabled="true"]:hover{background:transparent;transform:none;color:inherit}.navigation nav [aria-disabled="true"] svg,.suggestions [aria-disabled="true"] svg{color:inherit}.conversation{overscroll-behavior:contain;scrollbar-gutter:stable}.audit-progress,.audit-complete{background:rgba(0,77,117,.051);border:1px solid #02477218;border-radius:18px;color:#111;width:100%;margin:0 0 24px;flex-shrink:0}.audit-progress{padding:32px}.audit-progress h2{font-size:22px;font-weight:600;line-height:1.25;margin:7px 0 45px}.audit-progress ol{padding:0;margin:0;list-style:none;display:flex;flex-direction:column;gap:45px}.audit-progress li{position:relative;padding-right:54px;min-height:51px}.audit-stage-track{height:10px;background:#e9e9e9;border-radius:10px;overflow:hidden;margin-bottom:14px}.audit-stage-track>span{height:100%;display:block;background:#024772;border-radius:10px;transition:width .1s linear}.audit-stage-label{font-size:18px;line-height:1.25;display:block;color:#6d7477}.stage-active .audit-stage-label,.stage-complete .audit-stage-label{color:#024772}.audit-stage-icon{position:absolute;right:0;top:-8px;width:28px;height:28px;display:grid;place-items:center;color:#111}.audit-spinner{display:block;width:23px;height:23px;border:2px solid #b9cbd5;border-top-color:#024772;border-radius:50%;animation:spin 1s linear infinite}.audit-complete{display:flex;align-items:center;min-height:108px;padding:24px 30px;gap:14px;position:relative}.audit-report-link{display:flex;align-items:center;gap:10px;color:#111;text-decoration:none;font-size:22px;font-weight:600;line-height:1.3;min-width:0;flex:1}.audit-report-link>svg{flex-shrink:0}.audit-report-actions{display:flex;align-items:center;gap:26px}.audit-report-actions>button,.audit-report-actions>a{padding:4px;display:grid;place-items:center;color:#111;background:none;border:0}.audit-report-link:hover{text-decoration:underline;text-underline-offset:4px}.audit-report-actions button:hover{color:#024772}.profile-menu-shade{position:fixed;inset:0;z-index:39;background:transparent}.profile-flyout{position:fixed;right:40px;top:111px;z-index:40;width:326px;background:#fdfdfd;border:1px solid #024772;border-radius:19px;padding:34px 30px;box-shadow:0 16px 40px #193d5312;color:#292929;max-height:calc(100dvh - 130px);overflow:auto}.profile-menu-identity{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px;margin-bottom:42px}.profile-menu-identity>div{display:flex;flex-direction:column;gap:9px}.profile-menu-identity strong{font-size:22px;font-weight:600;white-space:nowrap;line-height:1.1}.profile-menu-identity span{font-size:18px;line-height:1.2;white-space:nowrap}.profile-menu-identity img{width:64px;height:64px;object-fit:cover;object-position:center;border-radius:50%;flex-shrink:0}.profile-flyout ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:30px}.profile-flyout li{display:flex;align-items:center;gap:24px;font-size:22px;line-height:32px;height:32px;white-space:nowrap;outline-offset:7px;border-radius:3px}.profile-flyout li:focus-visible{outline:2px solid #024772}.profile-flyout li svg{flex-shrink:0}.report-unavailable{font-size:13px;color:#647b8a;width:100%}.profile{position:relative;z-index:40}.performance:has(.profile[aria-expanded="true"]){z-index:41}.profile-flyout{z-index:43}.profile-menu-shade{z-index:42}.profile[aria-expanded="true"]{z-index:44}
+@media(max-width:1699px){.audit-progress{padding:25px}.audit-progress h2{font-size:21px;margin-bottom:38px}.audit-progress ol{gap:32px}.audit-stage-label{font-size:16px}.audit-complete{padding:22px;min-height:96px}.audit-report-link{font-size:20px}.audit-report-actions{gap:15px}.profile-flyout{right:24px}}
+@media(max-width:1199px){.profile-flyout{right:28px;top:125px;max-height:calc(100dvh - 145px)}}
+@media(max-width:767px){.audit-progress{padding:22px 18px;border-radius:16px}.audit-progress h2{font-size:20px;margin:2px 0 30px}.audit-progress ol{gap:26px}.audit-progress li{padding-right:36px;min-height:46px}.audit-stage-track{height:8px;margin-bottom:10px}.audit-stage-label{font-size:14px}.audit-stage-icon{right:0;top:-8px}.audit-complete{padding:20px 16px;gap:10px;min-height:95px;border-radius:15px}.audit-report-link{font-size:18px;gap:7px}.audit-report-link>svg{width:22px;height:22px}.audit-report-actions{gap:9px}.audit-report-actions svg{width:23px;height:23px}.profile-flyout{right:12px;width:min(326px,calc(100vw - 24px));top:125px;padding:28px 24px;max-height:calc(100dvh - 137px)}.profile-menu-identity{margin-bottom:36px;gap:10px}.profile-menu-identity strong{font-size:21px}.profile-menu-identity span{font-size:16px}.profile-menu-identity img{width:58px;height:58px}.profile-flyout li{font-size:20px;gap:20px}.profile-flyout ul{gap:26px}}
+@media(max-width:359px){.audit-complete{flex-wrap:wrap;gap:14px}.audit-report-link{flex-basis:100%}.audit-report-actions{margin-left:auto}.profile-flyout{padding:24px 20px}.profile-menu-identity strong{font-size:19px}.profile-menu-identity span{font-size:15px}.profile-menu-identity img{width:52px;height:52px}.profile-flyout li{font-size:18px;gap:18px}}
+@media(prefers-reduced-motion:reduce){.audit-stage-track>span,.audit-spinner{animation:none;transition:none}.audit-spinner{border-color:#024772}}
+.reduced-motion .audit-stage-track>span,.reduced-motion .audit-spinner{animation:none;transition:none}.reduced-motion .audit-spinner{border-color:#024772}
+.customer-logo[alt="kaden & kai"]{filter:brightness(0);width:130px;height:34px}.customer-logo[alt="Black Blocks"]{width:64px;height:62px;object-fit:contain}
+.app{min-height:0}
+@media(max-height:650px){.chat{padding-top:24px}.bear-frame{width:60px;height:60px}.bear-frame img{width:120px;height:81px;left:-30px;top:-7px}.identity{height:52px;width:120px;margin-top:-10px}.identity>strong{font-size:19px}.agent-status{font-size:12px}.composer-area{margin-bottom:22px}.composer{min-height:60px;padding-top:7px;padding-bottom:7px}.welcome{padding-bottom:20px}.suggestions button{height:90px;gap:12px}.suggestions button>svg{height:25px;width:25px}.conversation{margin-top:8px;margin-bottom:12px;padding-top:16px}.profile-flyout{top:90px;max-height:calc(100dvh - 102px)}}
+@media(max-height:650px) and (max-width:767px){.chat{padding-top:70px}.suggestions button{height:40px;min-height:40px}.welcome{padding-bottom:16px}.composer-area{margin-bottom:22px}.bear-frame{height:48px}.bear-frame img{width:92px;height:62px;left:-16px;top:-4px}.identity{height:48px}.profile-flyout{top:90px}}
+.customer-select select.customer-domain-long{font-size:15px;padding-right:32px}
+.profile-menu-photo{display:block;width:64px;height:64px;border-radius:50%;overflow:hidden;flex-shrink:0}.profile-menu-identity .profile-menu-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.35);transform-origin:50% 30%;border-radius:0}
+@media(max-width:767px){.profile-menu-photo{width:58px;height:58px}}
+@media(max-width:359px){.profile-menu-photo{width:52px;height:52px}}
+.customer-logo[alt="Blume"]{filter:brightness(0)}
+.audit-progress h2{margin-bottom:7px}.audit-progress>.audit-site{font-size:14px;color:#526a78;margin:0 0 35px}.audit-report-link{flex-direction:column;align-items:flex-start;gap:7px}.audit-report-heading{display:flex;align-items:center;gap:10px}.audit-report-heading svg{flex:none}.audit-site{font-size:14px;font-weight:400;line-height:1.3;color:#526a78;overflow-wrap:anywhere}.profile-flyout li>button{display:flex;align-items:center;gap:24px;padding:0;width:100%;height:100%;font:inherit;text-align:left;outline-offset:7px;border-radius:3px}.profile-flyout li>button:focus-visible{outline:2px solid #024772}.account-panel{display:flex;flex-direction:column;gap:12px;margin-top:24px}.account-panel>img{width:72px;height:72px;border-radius:50%;object-fit:cover}.account-panel>strong{font-size:22px}.account-panel>span{color:#647b8a}.account-panel>p{margin:0}
+@media(max-width:767px){.audit-progress>.audit-site{font-size:13px;margin-bottom:25px}.audit-site{font-size:13px}.audit-report-heading{gap:7px}.audit-report-heading svg{height:22px;width:22px}.profile-flyout li>button{gap:20px}}
+@media(max-width:359px){.profile-flyout li>button{gap:18px}}
+/* Browser annotation refinements. */
+.customer-select{z-index:32}.customer-trigger{width:100%;height:38px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid #dfe6e9;border-radius:10px;padding:0 13px;font-size:14px;font-weight:400;color:#344b5a;text-align:left}.customer-trigger>span{min-width:0;white-space:nowrap}.customer-select .customer-trigger>svg{position:static;width:16px;height:16px;flex:none;pointer-events:none}.customer-trigger:hover{border-color:#adc1ce}.customer-trigger[aria-expanded="true"]{border-color:#6b96af;box-shadow:0 0 0 2px #0247720a}.customer-options{position:absolute;top:calc(100% + 7px);left:0;width:100%;margin:0;padding:6px;list-style:none;background:#fff;border:1px solid #dfe6e9;border-radius:12px;box-shadow:0 10px 30px #193d531a;z-index:33}.customer-options>li{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:38px;padding:9px 9px;border-radius:7px;font-size:14px;font-weight:400;line-height:1.4;color:#344b5a;cursor:pointer;white-space:nowrap}.customer-options>li.highlighted{background:#edf3f6;color:#024772}.customer-select .customer-options svg{position:static;flex:none;width:16px;height:16px}.profile[aria-expanded="true"]{visibility:hidden}.profile-menu-identity{height:62px}.profile-menu-photo{width:62px;height:62px;padding:0;border:0;background:none}.profile-menu-identity .profile-menu-photo img{transform:none;object-fit:cover;object-position:center}.message.user>.message-author{text-align:right;padding-right:3px}.message.assistant>div{border:1px solid #dfe6e9;background:#fff;border-radius:18px 18px 18px 3px;padding:14px 19px;line-height:1.65;overflow-wrap:anywhere}.message.assistant{margin-right:26px}
+@media(max-width:767px){.customer-trigger{font-size:14px}.profile-flyout{padding:34px 30px}.profile-menu-identity{height:62px}.profile-menu-photo{width:62px;height:62px}.profile-menu-identity .profile-menu-photo img{width:100%;height:100%}.message.assistant{margin-right:12px}.message.assistant>div{padding:13px 16px}}
+.profile-menu-identity{position:sticky;top:0;z-index:2;background:#fdfdfd}
+
+@media(max-width:1699px){.customer-select{position:relative}}
+/* Reveal the overlay from its avatar corner without moving the avatar. */
+.profile-flyout{animation:profile-reveal 220ms cubic-bezier(.2,.8,.2,1) both}
+.profile-flyout ul,.profile-menu-identity>div{animation:profile-content-in 180ms ease-out 40ms both}
+@keyframes profile-reveal{from{clip-path:inset(0 0 calc(100% - 108px) 0 round 19px)}to{clip-path:inset(0 0 0 0 round 19px)}}
+@keyframes profile-content-in{from{opacity:0}to{opacity:1}}
+.reduced-motion .profile-flyout,.reduced-motion .profile-flyout ul,.reduced-motion .profile-menu-identity>div{animation:none}
+@media(prefers-reduced-motion:reduce){.profile-flyout,.profile-flyout ul,.profile-menu-identity>div{animation:none}}
+/* Let the final checked stage register before revealing the report. */
+.audit-progress{transition:max-height 260ms ease-in-out,opacity 260ms ease-in-out}
+.audit-progress-exit{overflow:hidden;opacity:0;pointer-events:none}
+.audit-report-enter{animation:audit-report-in 220ms ease-out both}
+@keyframes audit-report-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.reduced-motion .audit-progress,.reduced-motion .audit-report-enter{transition:none;animation:none}
+@media(prefers-reduced-motion:reduce){.audit-progress,.audit-report-enter{transition:none;animation:none}}
+/* Match the account menu to the application's control typography. */
+.profile-menu-identity strong{font-size:18px;line-height:1.3}
+.profile-menu-identity span{font-size:14px;line-height:1.4}
+.profile-flyout li{font-size:16px;height:44px;line-height:24px}
+.profile-flyout ul{gap:12px}
+.profile-flyout li>button{gap:16px;padding:8px 10px;border-radius:10px;transition:background .2s,color .2s}
+.profile-flyout li>button svg{width:22px;height:22px}
+.profile-flyout li>button:hover,.profile-flyout li>button:focus-visible{background:#e5edf1;color:#024772}
+/* Compact audit: one overall bar with a readable seven-stage checklist. */
+.audit-progress.audit-compact{padding:22px}
+.audit-compact h2{font-size:20px;line-height:1.3;margin:0 0 4px;font-weight:500}
+.audit-compact>.audit-site{font-size:14px;margin:0 0 18px}
+.audit-overall-label{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:#526a78;margin-bottom:8px}
+.audit-overall-track{height:8px;background:#dce7ed;border-radius:8px;overflow:hidden;margin-bottom:16px}
+.audit-overall-track>span{display:block;height:100%;background:#024772;border-radius:8px;transition:width .1s linear}
+.audit-compact ol{gap:2px}
+.audit-compact li{display:flex;align-items:center;gap:12px;min-height:34px;padding:6px 8px;border-radius:10px}
+.audit-compact .audit-stage-label{font-size:15px;line-height:1.4;color:#7b858c}
+.audit-compact .audit-stage-icon{position:static;width:22px;height:22px;flex:none;display:grid;place-items:center;color:#8a99a2}
+.audit-compact .stage-complete .audit-stage-label,.audit-compact .stage-active .audit-stage-label{color:#263d4b}
+.audit-compact .stage-complete .audit-stage-icon,.audit-compact .stage-active .audit-stage-icon{color:#024772}
+.audit-compact .stage-active{background:#02477209}
+.audit-compact .audit-spinner{width:20px;height:20px}
+@media(max-width:767px){.audit-progress.audit-compact{padding:18px}.audit-compact h2{font-size:18px}.audit-compact .audit-stage-label{font-size:14px}.audit-compact li{gap:10px;padding:6px 4px}}
+.reduced-motion .audit-overall-track>span{transition:none}
+@media(prefers-reduced-motion:reduce){.audit-overall-track>span{transition:none}}
+/* A lighter, narrower account flyout for the smaller menu type. */
+.profile-flyout{width:min(288px,calc(100vw - 12px));padding-left:24px;border:.5px solid #02477224;box-shadow:0 10px 30px #193d530d}
+.composer .stop-task{cursor:pointer;opacity:1}
+.composer .stop-task:hover{background:#013652;color:#fff}
+.audit-stopped .audit-overall-track>span{background:#8495a0;transition:none}
+/* Familiar conversational bubbles: content-sized, soft, and consistently rounded. */
+.conversation .message{font-size:16px;line-height:1.6;margin-bottom:24px;white-space:normal}
+.conversation .message-author{font-size:11px;font-weight:400;line-height:1.4;color:#87929a;margin-bottom:6px;padding:0 4px}
+.conversation .message.user{width:fit-content;max-width:85%;margin-left:auto;margin-right:0}
+.conversation .message.user>.message-author{text-align:right;padding-right:4px}
+.conversation .message.user>div{background:#F4F6F8;border:0;border-radius:20px;padding:11px 16px;color:#202b33;white-space:pre-wrap;overflow-wrap:anywhere}
+.conversation .message.assistant{width:fit-content;max-width:94%;margin-left:0;margin-right:auto}
+.conversation .message.assistant>div{background:#fafbfc;border:1px solid #e9edf0;border-radius:18px;padding:13px 16px;color:#34434e;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:767px){.conversation .message.user{max-width:88%}.conversation .message.assistant{max-width:96%}}
+/* Footer navigation shares the main navigation hover and focus treatment. */
+.nav-bottom>button{padding-left:12px;padding-right:12px;margin-left:-12px;width:calc(100% + 24px);transition:background .2s,color .2s}
+.nav-bottom>button:hover,.nav-bottom>button:focus-visible{background:#e5edf1;color:#024772}
+.nav-bottom>button:hover svg,.nav-bottom>button:focus-visible svg{color:#024772}
+/* Keep the mascot in front of the overlapping name/activity card. */
+.agent-header .bear-frame{z-index:2}
+/* Circular mascot in front of the overlapping status card; no radial fade. */
+.agent-header .bear-frame{width:100px;height:100px;background:#fff;mask-image:none;border-radius:50%;overflow:hidden;z-index:2}
+.agent-header .bear-frame img{width:180px;height:122px;left:-40px;top:-2px;object-fit:contain;mix-blend-mode:normal;mask-image:none}
+.agent-header .identity{position:relative;width:140px;height:70px;margin-top:-10px;border-radius:28px;border:0;background:#fff;box-shadow:0 10px 22px #0247722e;gap:2px;z-index:1;flex-shrink:0}
+.agent-header .identity>strong{font-size:20px;font-weight:400;line-height:1.25;letter-spacing:0;color:#111}
+.agent-header .agent-status{font-size:14px;line-height:1.4;color:#929292}
+@media(max-height:650px){.agent-header .bear-frame{width:80px;height:80px}.agent-header .bear-frame img{width:144px;height:98px;left:-32px;top:0}.agent-header .identity{margin-top:-8px}}
+/* Reserve clear space beneath the foreground circle for the agent name. */
+.agent-header .identity{padding-top:10px}
+
+/* Left navigation: Outfit Light with slightly softened icons. */
+.navigation nav button,.navigation .nav-bottom>button{font-weight:300}
+.navigation nav button svg,.navigation .nav-bottom>button svg{opacity:.85}
