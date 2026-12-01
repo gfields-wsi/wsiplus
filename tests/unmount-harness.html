@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Test-only WSI+ lifecycle harness</title></head><body><div id="harness-root"></div><script type="module">
+import {createElement} from 'react';
+import {createRoot} from 'react-dom/client';
+import {App} from '/src/App.tsx';
+let root;
+window.__mount=()=>{root=createRoot(document.getElementById('harness-root'));root.render(createElement(App));};
+window.__unmount=()=>root.unmount();
+window.__harnessReady=true;
+</script></body></html>
