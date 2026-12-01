@@ -1,8 +1,8 @@
-> Historical review of the earlier frontend prototype. For the current simulated-audit implementation, use [FUNCTIONAL-TEST-REPORT.md](FUNCTIONAL-TEST-REPORT.md) and [ACCEPTANCE-MATRIX.md](ACCEPTANCE-MATRIX.md).
+> Historical review of the earlier frontend prototype. For the current simulated-audit implementation, use [FUNCTIONAL-TEST-REPORT.md](../testing/FUNCTIONAL-TEST-REPORT.md) and [ACCEPTANCE-MATRIX.md](../testing/ACCEPTANCE-MATRIX.md).
 
 # Independent prototype review
 
-**Latest acceptance — November 27:** The current self-guided revision supersedes the historical scopes/counts below. See [FUNCTIONAL-TEST-REPORT.md](</Users/gregfields/Desktop/WSI Plus/FUNCTIONAL-TEST-REPORT.md>) and [ACCEPTANCE-MATRIX.md](</Users/gregfields/Desktop/WSI Plus/ACCEPTANCE-MATRIX.md>) for 66/66 browser groups, 18/18 unit tests, verified deployment parity, and the accepted external PDF publication dependency.
+**Latest acceptance — November 27:** The current self-guided revision supersedes the historical scopes/counts below. See [FUNCTIONAL-TEST-REPORT.md](../testing/FUNCTIONAL-TEST-REPORT.md) and [ACCEPTANCE-MATRIX.md](../testing/ACCEPTANCE-MATRIX.md) for 66/66 browser groups, 18/18 unit tests, verified deployment parity, and the accepted external PDF publication dependency.
 
 Reviewed November 25, 2026 against the supplied intended design, numbered requirements, and accepted implementation plan.
 

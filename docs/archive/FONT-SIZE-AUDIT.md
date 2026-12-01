@@ -8,7 +8,7 @@ The main inconsistencies are oversized navigation/composer text and undersized p
 
 ## Evidence and comparison limits
 
-Measured computed browser styles in the production preview at 1920×1080, 1792×1105, 1440×900, 390×844 and 390×600, at the browser's default zoom. Collected 4,125 repeated element/state observations, not 4,125 distinct components. States: welcome, customer options, Support, Billing, Settings, profile flyout, user/assistant text, running audit, completed report, Profile, WSI Directory and Switch Accounts. Snapshot data: [qa/font-audit.json](qa/font-audit.json). Screenshots: `qa/font-audit-WIDTHxHEIGHT.png`. Source CSS also reviewed for toast, share-link and report-error styles.
+Measured computed browser styles in the production preview at 1920×1080, 1792×1105, 1440×900, 390×844 and 390×600, at the browser's default zoom. Collected 4,125 repeated element/state observations, not 4,125 distinct components. States: welcome, customer options, Support, Billing, Settings, profile flyout, user/assistant text, running audit, completed report, Profile, WSI Directory and Switch Accounts. Snapshot data: [qa/font-audit.json](../../qa/font-audit.json). Screenshots: `qa/font-audit-WIDTHxHEIGHT.png`. Source CSS also reviewed for toast, share-link and report-error styles.
 
 Not a live DOM audit of the user's ChatGPT/Codex client. Official OpenAI sources establish an analogous scale, not a component-by-component specification for every version/platform:
 

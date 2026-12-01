@@ -74,14 +74,19 @@ The user-supplied report is `public/auditreport.pdf`; the build copies it alongs
 | `public/` | Images, bundled report and static files |
 | `tests/` | Unit, conversation and browser regression tests |
 | `scripts/` | Response inventory and appearance helpers |
+| `docs/` | Conversation references, test plans, reports and archived research |
 | `qa/` | Structured validation evidence; generated screenshots stay local |
 
 Customer asset provenance is in `public/assets/logo-sources.json`. Blume is the skincare brand at blume.com; the selector retains the requested blume.ca label.
 
-## Conversation documentation
+## Documentation
 
-- [Response inventory](CONVERSATIONAL-RESPONSES.md)
-- [Test plan](CONVERSATIONAL-TEST-PLAN.md)
-- [Audit history and limitations](CONVERSATIONAL-AUDIT-RESULTS.md)
+- [Response inventory](docs/conversation/CONVERSATIONAL-RESPONSES.md)
+- [Test plan](docs/testing/CONVERSATIONAL-TEST-PLAN.md)
+- [Audit history and limitations](docs/testing/CONVERSATIONAL-AUDIT-RESULTS.md)
+
+- [Acceptance matrix](docs/testing/ACCEPTANCE-MATRIX.md)
+- [Functional test report](docs/testing/FUNCTIONAL-TEST-REPORT.md)
+- [Historical design audits and research](docs/archive/)
 
 Historic QA reports document earlier iterations and should be read alongside the current source/tests. Passing authored cases does not guarantee recognition of every possible utterance.

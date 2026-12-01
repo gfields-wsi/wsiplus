@@ -8,7 +8,7 @@ Verified the customer dropdown’s six choices, compact Outfit styling, placemen
 
 The first pass found a 34px avatar displacement in every engine and viewport. After the application fix, the overlay avatar matches the original image’s coordinates within 1px, dimensions, source, and crop. Opening causes no surrounding layout shift. The overlay stays within the viewport, contains keyboard focus, closes through Escape/outside/avatar, and restores trigger focus. Desktop and mobile screenshots were also inspected directly.
 
-Evidence: [machine-readable results](qa/annotation-results.json), [desktop overlay](qa/annotation-chromium-1792-profile.png), [mobile overlay](qa/annotation-chromium-390-profile.png), [desktop messages](qa/annotation-chromium-1792-messages.png), [dropdown](qa/annotation-chromium-1792-dropdown.png), [focused test](tests/annotation-checks.mjs).
+Evidence: [machine-readable results](../../qa/annotation-results.json), [desktop overlay](../../qa/annotation-chromium-1792-profile.png), [mobile overlay](../../qa/annotation-chromium-390-profile.png), [desktop messages](../../qa/annotation-chromium-1792-messages.png), [dropdown](../../qa/annotation-chromium-1792-dropdown.png), [focused test](../../tests/annotation-checks.mjs).
 
 The existing functional runner’s customer-selection helpers were migrated to the new accessible combobox. The full 66-group suite was deliberately **not rerun** for this focused annotation revision; its previous results apply to the preceding build. These checks do not verify actual published PDF contents; report publication remains the previously accepted external dependency.
 
@@ -18,7 +18,7 @@ A targeted Chromium clock check passed with normal and reduced motion: all seven
 
 ## Approved compact-card follow-up
 
-Targeted Chromium checks passed at 1792×1105 and 390×844: a single monotonic overall progress bar, all seven labels, correct step and row states, and no page horizontal overflow. Card heights were 410.19px desktop and 399.58px mobile. The 650ms completed hold and 260ms exit, retained report site/actions, and repeated attempts passed. Both screenshots were inspected: [desktop](qa/compact-audit-1792.png), [mobile](qa/compact-audit-390.png). Evidence: `qa/compact-audit-results.json`; reproducible check: `tests/compact-audit-check.mjs`. This approved layout supersedes the earlier seven-bar presentation. No full-suite or cross-browser rerun was performed for this change.
+Targeted Chromium checks passed at 1792×1105 and 390×844: a single monotonic overall progress bar, all seven labels, correct step and row states, and no page horizontal overflow. Card heights were 410.19px desktop and 399.58px mobile. The 650ms completed hold and 260ms exit, retained report site/actions, and repeated attempts passed. Both screenshots were inspected: [desktop](../../qa/compact-audit-1792.png), [mobile](../../qa/compact-audit-390.png). Evidence: `qa/compact-audit-results.json`; reproducible check: `tests/compact-audit-check.mjs`. This approved layout supersedes the earlier seven-bar presentation. No full-suite or cross-browser rerun was performed for this change.
 
 ## Stop control follow-up
 

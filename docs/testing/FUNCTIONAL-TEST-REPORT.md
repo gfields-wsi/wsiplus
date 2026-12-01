@@ -10,7 +10,7 @@ This revision supersedes yesterday's inactive-control and one-active-run assumpt
 | Firefox | 153.0 | 22/22 passed |
 | Webkit | 26.5 | 22/22 passed |
 
-The [results](</Users/gregfields/Desktop/WSI Plus/qa/functional-results.json>) identify the tested production and lifecycle source hashes. The [acceptance matrix](</Users/gregfields/Desktop/WSI Plus/ACCEPTANCE-MATRIX.md>) maps the current requirements.
+The [results](../../qa/functional-results.json) identify the tested production and lifecycle source hashes. The [acceptance matrix](ACCEPTANCE-MATRIX.md) maps the current requirements.
 
 Verified behavior includes:
 
@@ -22,13 +22,13 @@ Verified behavior includes:
 
 ## Visual evidence
 
-[Progress](</Users/gregfields/Desktop/WSI Plus/qa/functional-chromium-progress.png>) · [Completion](</Users/gregfields/Desktop/WSI Plus/qa/functional-chromium-complete.png>) · [Profile menu](</Users/gregfields/Desktop/WSI Plus/qa/functional-chromium-profile.png>) · [Mobile progress](</Users/gregfields/Desktop/WSI Plus/qa/functional-chromium-mobile-progress.png>)
+[Progress](../../qa/functional-chromium-progress.png) · [Completion](../../qa/functional-chromium-complete.png) · [Profile menu](../../qa/functional-chromium-profile.png) · [Mobile progress](../../qa/functional-chromium-mobile-progress.png)
 
-Compared against the supplied [progress](</Users/gregfields/Desktop/WSI Plus/qa/reference-seo-progress.png>), [completion](</Users/gregfields/Desktop/WSI Plus/qa/reference-seo-complete.png>) and [profile](</Users/gregfields/Desktop/WSI Plus/qa/reference-profile.png>) references. Styling is preserved; site captions are the requested addition. No initial onboarding/footer copy was added.
+Compared against the supplied [progress](../../qa/reference-seo-progress.png), [completion](../../qa/reference-seo-complete.png) and [profile](../../qa/reference-profile.png) references. Styling is preserved; site captions are the requested addition. No initial onboarding/footer copy was added.
 
 ## Delivery and remaining dependency
 
-The 27-file [deployment ZIP](</Users/gregfields/Desktop/WSI Plus/wsi-plus-prototype.zip>) was independently verified for exact path/byte parity with the tested build, clean CRC and every [manifest hash](</Users/gregfields/Desktop/WSI Plus/qa/build-manifest.json>). No test PDF is included.
+The 27-file deployment ZIP (`wsi-plus-prototype.zip`; local historical artifact) was independently verified for exact path/byte parity with the tested build, clean CRC and every [manifest hash](../../qa/build-manifest.json). No test PDF is included.
 
 ZIP SHA-256: `04f7b9b6ed9ad802b06564c963a9daed10e63d7db1eb9b50af33d98d1bf69310`.
 
