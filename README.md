@@ -4,7 +4,7 @@
 
 A browser-based digital marketing assistant with a rules-based conversation system and a simulated SEO audit workflow. It runs as a static React application. No LLM API, backend, database or authentication server is required.
 
-## Technology and architecture
+## Technology
 
 - **TypeScript / JavaScript**: Application logic, conversation routing, and session state.
 - **React 19**: Interactive interface and reusable components.
@@ -35,7 +35,7 @@ pnpm preview
 
 The source was freshly installed, passed all 406 automated test groups, passed TypeScript checking, and rebuilt byte-for-byte into the verified December 1, 2026 deployment release. Browser test scripts may require Playwright browser installation; some historical evidence scripts contain machine-specific paths.
 
-## Deploy to HostPapa
+## Deploy to Web Server
 
 Upload the complete **contents of dist/** into your website's `/semi/` directory:
 
