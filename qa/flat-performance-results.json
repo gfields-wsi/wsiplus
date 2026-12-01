@@ -1,0 +1,42 @@
+[
+  {
+    "engine": "chromium",
+    "width": 1920,
+    "status": "passed"
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "status": "passed"
+  },
+  {
+    "engine": "chromium",
+    "width": 1024,
+    "status": "passed"
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "status": "passed"
+  },
+  {
+    "engine": "firefox",
+    "width": 1920,
+    "status": "passed"
+  },
+  {
+    "engine": "firefox",
+    "width": 390,
+    "status": "passed"
+  },
+  {
+    "engine": "webkit",
+    "width": 1920,
+    "status": "passed"
+  },
+  {
+    "engine": "webkit",
+    "width": 390,
+    "status": "passed"
+  }
+]

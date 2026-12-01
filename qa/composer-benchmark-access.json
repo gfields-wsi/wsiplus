@@ -1,0 +1,39 @@
+[
+  {
+    "url": "https://chatgpt.com/",
+    "title": "Just a moment...",
+    "text": "",
+    "inputs": []
+  },
+  {
+    "url": "https://claude.ai/new",
+    "title": "Just a moment...",
+    "text": "claude.ai\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a6139230f88ec7b6\nPerformance and Security by Cloudflare\nPrivacy",
+    "inputs": []
+  },
+  {
+    "url": "https://gemini.google.com/app",
+    "title": "Google Gemini",
+    "text": "Gemini\nNew chat\nImages\nSign in to save activity\nSettings\nSign in\nGet App\nHi, I'm Gemini. Where should we start?\n\n\n\n\nAuto\nChat\nTask\nHand off your to-dos\nFrom booking travel to planning meals, let Gemini check things off your list.\n\nGoogle Terms\nOpens in a new window\n and the Google Privacy Policy\nOpens in a new window\n apply. Gemini is AI and can ma",
+    "inputs": [
+      {
+        "tag": "DIV",
+        "role": "textbox",
+        "placeholder": "Ask Gemini",
+        "width": 443.15625,
+        "height": 24,
+        "font": "17px",
+        "parent": "<rich-textarea _ngcontent-ng-c870568004=\"\" atmentions=\"\" class=\"text-input-field_textarea ql-container ql-bubble ng-tns-c870568004-4 simplified-input "
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "placeholder": null,
+        "width": 0,
+        "height": 1,
+        "font": "17px",
+        "parent": "<rich-textarea _ngcontent-ng-c870568004=\"\" atmentions=\"\" class=\"text-input-field_textarea ql-container ql-bubble ng-tns-c870568004-4 simplified-input "
+      }
+    ]
+  }
+]

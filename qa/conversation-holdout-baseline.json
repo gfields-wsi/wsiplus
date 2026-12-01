@@ -1,0 +1,325 @@
+{
+  "corpus": "v1-frozen",
+  "contract": "Requirements-derived held-out paraphrases; no production-pattern inspection",
+  "total": 49,
+  "passed": 27,
+  "failed": 22,
+  "cases": [
+    {
+      "id": "I1",
+      "cluster": "informational-paraphrase",
+      "input": "I'd love a plain-English explanation of SEO audits",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'audit' !== 'reply'\n"
+    },
+    {
+      "id": "I2",
+      "cluster": "informational-paraphrase",
+      "input": "Could we go over what an SEO audit covers?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'audit' !== 'reply'\n"
+    },
+    {
+      "id": "I3",
+      "cluster": "informational-paraphrase",
+      "input": "I need to understand SEO auditing before we start.",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /audit|crawl|analytics|health/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "id": "I4",
+      "cluster": "informational-paraphrase",
+      "input": "Please explain the checks in an SEO audit.",
+      "status": "passed"
+    },
+    {
+      "id": "I5",
+      "cluster": "informational-paraphrase",
+      "input": "What exactly happens during an SEO audit?",
+      "status": "passed"
+    },
+    {
+      "id": "I6",
+      "cluster": "informational-paraphrase",
+      "input": "Can you describe an SEO audit to a beginner?",
+      "status": "passed"
+    },
+    {
+      "id": "I7",
+      "cluster": "informational-paraphrase",
+      "input": "Would you explain why someone would use an SEO audit?",
+      "status": "passed"
+    },
+    {
+      "id": "I8",
+      "cluster": "informational-paraphrase",
+      "input": "I am looking to learn about the SEO audit process.",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'audit' !== 'reply'\n"
+    },
+    {
+      "id": "I9",
+      "cluster": "informational-paraphrase",
+      "input": "How frequently does a changing website need an audit?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /schedule|change|quarter|cadence|regular/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "id": "I10",
+      "cluster": "informational-paraphrase",
+      "input": "Can I hand the audit PDF to my web developer?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /PDF|report|share|download/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "id": "I11",
+      "cluster": "informational-paraphrase",
+      "input": "Could an SEO audit alter my live pages?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'audit' !== 'reply'\n"
+    },
+    {
+      "id": "I12",
+      "cluster": "informational-paraphrase",
+      "input": "Are SEO audits helpful for a tiny online shop?",
+      "status": "passed"
+    },
+    {
+      "id": "I13",
+      "cluster": "informational-paraphrase",
+      "input": "Can you break down Core Web Vitals for me?",
+      "status": "passed"
+    },
+    {
+      "id": "I14",
+      "cluster": "informational-paraphrase",
+      "input": "I want to learn why duplicate pages matter.",
+      "status": "passed"
+    },
+    {
+      "id": "I15",
+      "cluster": "informational-paraphrase",
+      "input": "Would you explain what canonical URLs are?",
+      "status": "passed"
+    },
+    {
+      "id": "I16",
+      "cluster": "informational-paraphrase",
+      "input": "Could you explain the difference between CTR and ROAS?",
+      "status": "passed"
+    },
+    {
+      "id": "I17",
+      "cluster": "informational-paraphrase",
+      "input": "Can you assess whether I need an SEO audit?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'audit' !== 'reply'\n"
+    },
+    {
+      "id": "I18",
+      "cluster": "informational-paraphrase",
+      "input": "What do you mean when you say SEO audit?",
+      "status": "passed"
+    },
+    {
+      "id": "A1",
+      "cluster": "execution-target-accuracy",
+      "input": "Please carry out an SEO audit for Miik",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ Set(2) {\n+   'carry out',\n- Set(1) {\n    'miik.ca'\n  }\n"
+    },
+    {
+      "id": "A2",
+      "cluster": "execution-target-accuracy",
+      "input": "Would you mind running an SEO audit for example.net?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ Set(2) {\n- Set(1) {\n    'example.net',\n+   'mind running'\n  }\n"
+    },
+    {
+      "id": "A3",
+      "cluster": "execution-target-accuracy",
+      "input": "Can you run an SEO audit for Security First?",
+      "status": "passed"
+    },
+    {
+      "id": "A4",
+      "cluster": "execution-target-accuracy",
+      "input": "Audit https://WWW.EXAMPLE.NET:8443/products?q=one#detail",
+      "status": "passed"
+    },
+    {
+      "id": "A5",
+      "cluster": "execution-target-accuracy",
+      "input": "Please run SEO audits on first.example and second.example",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ Set(3) {\n+   'audits',\n- Set(2) {\n    'first.example',\n    'second.example'\n  }\n"
+    },
+    {
+      "id": "A6",
+      "cluster": "execution-target-accuracy",
+      "input": "Run an SEO audit for Miik covering redirects and broken links",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ Set(2) {\n+   'covering redirects broken',\n- Set(1) {\n    'miik.ca'\n  }\n"
+    },
+    {
+      "id": "A7",
+      "cluster": "execution-target-accuracy",
+      "input": "Can you help me perform an SEO audit for Acme Studio?",
+      "status": "passed"
+    },
+    {
+      "id": "U1",
+      "cluster": "audit-type-boundary",
+      "input": "Please carry out a cyber security audit for example.net",
+      "status": "passed"
+    },
+    {
+      "id": "U2",
+      "cluster": "audit-type-boundary",
+      "input": "Could you run an accessibility compliance audit for Miik?",
+      "status": "passed"
+    },
+    {
+      "id": "U3",
+      "cluster": "audit-type-boundary",
+      "input": "Run an audit of social media for example.net",
+      "status": "passed"
+    },
+    {
+      "id": "U4",
+      "cluster": "audit-type-boundary",
+      "input": "I need an agentic commerce readiness audit",
+      "status": "passed"
+    },
+    {
+      "id": "U5",
+      "cluster": "audit-type-boundary",
+      "input": "Can you perform an email marketing audit for my brand?",
+      "status": "passed"
+    },
+    {
+      "id": "N1",
+      "cluster": "decline-clears-consent",
+      "input": "Please don't perform an SEO audit for Miik",
+      "status": "passed"
+    },
+    {
+      "id": "N2",
+      "cluster": "decline-clears-consent",
+      "input": "I do not want an SEO audit",
+      "status": "passed"
+    },
+    {
+      "id": "N3",
+      "cluster": "decline-clears-consent",
+      "input": "Hold off on the SEO audit for now",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'audit' !== 'reply'\n"
+    },
+    {
+      "id": "N4",
+      "cluster": "decline-clears-consent",
+      "input": "Let's leave that audit for later",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'audit' !== 'reply'\n"
+    },
+    {
+      "id": "N5",
+      "cluster": "decline-clears-consent",
+      "input": "Not yet, please do not run it",
+      "status": "passed"
+    },
+    {
+      "id": "C1",
+      "cluster": "compound-coverage",
+      "input": "What does an SEO audit examine, and why would that be useful?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood/i. Input:\n\n'An SEO audit brings together checks of crawling, analytics, site health, content, links, authority, and benchmarks. It helps us organise potential issues and decide what deserves attention.\\n' +\n  '\\n' +\n  'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "id": "C2",
+      "cluster": "compound-coverage",
+      "input": "What is CTR, what is CPC, and how are they different?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood/i. Input:\n\n'CTR is clicks divided by impressions, expressed as a percentage. Whether it’s good depends on the channel, audience, and placement; there isn’t one universal benchmark.\\n' +\n  '\\n' +\n  'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "id": "C3",
+      "cluster": "compound-coverage",
+      "input": "What is a sitemap, and do I still need robots.txt?",
+      "status": "passed"
+    },
+    {
+      "id": "C4",
+      "cluster": "compound-coverage",
+      "input": "How does an audit work, and can I send the report to a client?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood/i. Input:\n\n'An SEO audit brings together checks of crawling, analytics, site health, content, links, authority, and benchmarks. It helps us organise potential issues and decide what deserves attention.\\n' +\n  '\\n' +\n  'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "id": "D1",
+      "cluster": "context-site-retention",
+      "input": "external learning → acknowledgement → help → procedural follow-up → run",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /help|audit|report|step|navigation|suggestion|chat/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "id": "D2",
+      "cluster": "procedural-reference",
+      "input": "scope → Could you show me the steps?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /navigation|suggestion|chat|Conduct SEO Audit/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "id": "D3",
+      "cluster": "procedural-reference",
+      "input": "scope → Where do I click to begin?",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /navigation|suggestion|chat|Conduct SEO Audit/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "id": "D4",
+      "cluster": "context-topic-switch",
+      "input": "audit → CTR → exactly how → no audit",
+      "status": "passed"
+    },
+    {
+      "id": "D5",
+      "cluster": "deferred-consent",
+      "input": "external request with explanation before action → question → accept",
+      "status": "passed"
+    },
+    {
+      "id": "D6",
+      "cluster": "correction",
+      "input": "scope for external site → correction to Miik → explicit run",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'pela' !== 'miik'\n"
+    },
+    {
+      "id": "D7",
+      "cluster": "fresh-context",
+      "input": "fresh bare references do not invent a task",
+      "status": "passed"
+    },
+    {
+      "id": "D8",
+      "cluster": "repair-clears-consent",
+      "input": "deferred task → correction/repair → sure",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'audit' !== 'reply'\n"
+    },
+    {
+      "id": "D9",
+      "cluster": "reset-context",
+      "input": "topic → start over → cannot resume target",
+      "status": "passed"
+    },
+    {
+      "id": "D10",
+      "cluster": "legacy-action-contract",
+      "input": "audit value → tell me more retains explicitly approved execution behavior",
+      "status": "passed"
+    }
+  ]
+}

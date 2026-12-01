@@ -1,0 +1,127 @@
+{
+  "pane": {
+    "width": 480,
+    "left": 1440,
+    "right": 1920
+  },
+  "padding": {
+    "left": "39px",
+    "right": "40px",
+    "bottom": "54px"
+  },
+  "table": {
+    "width": 400,
+    "scroll": 400
+  },
+  "page": {
+    "width": 1920,
+    "viewport": 1920
+  },
+  "rows": [
+    {
+      "selector": ".performance-top",
+      "left": 40,
+      "right": 40,
+      "width": 400,
+      "bottom": 980
+    },
+    {
+      "selector": ".customer-logo",
+      "left": 40,
+      "right": 348,
+      "width": 92,
+      "bottom": 994
+    },
+    {
+      "selector": ".profile",
+      "left": 378,
+      "right": 40,
+      "width": 62,
+      "bottom": 980
+    },
+    {
+      "selector": ".performance-content",
+      "left": 40,
+      "right": 40,
+      "width": 400,
+      "bottom": 54
+    },
+    {
+      "selector": ".purchases .section-heading",
+      "left": 40,
+      "right": 40,
+      "width": 400,
+      "bottom": 872
+    },
+    {
+      "selector": ".purchases .section-controls",
+      "left": 338,
+      "right": 40,
+      "width": 102,
+      "bottom": 872
+    },
+    {
+      "selector": ".purchases .section-controls button:last-child",
+      "left": 416,
+      "right": 40,
+      "width": 24,
+      "bottom": 872
+    },
+    {
+      "selector": ".purchases .section-controls button:last-child svg",
+      "left": 419,
+      "right": 43,
+      "width": 18,
+      "bottom": 875
+    },
+    {
+      "selector": ".table-wrap",
+      "left": 40,
+      "right": 40,
+      "width": 400,
+      "bottom": 635
+    },
+    {
+      "selector": ".weekly-traffic",
+      "left": 40,
+      "right": 40,
+      "width": 400,
+      "bottom": 174
+    },
+    {
+      "selector": ".weekly-bars",
+      "left": 40,
+      "right": 40,
+      "width": 400,
+      "bottom": 174
+    },
+    {
+      "selector": ".revenue-summary",
+      "left": 40,
+      "right": 40,
+      "width": 400,
+      "bottom": 54
+    },
+    {
+      "selector": ".revenue-summary .flat-revenue:last-child",
+      "left": 298.1875,
+      "right": 40,
+      "width": 141.8125,
+      "bottom": 54
+    },
+    {
+      "selector": ".sales .section-heading",
+      "left": 40,
+      "right": 40,
+      "width": 400,
+      "bottom": 474
+    },
+    {
+      "selector": ".sales .section-controls button:last-child",
+      "left": 416,
+      "right": 40,
+      "width": 24,
+      "bottom": 474
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "startedAt": "2026-11-26T21:01:06.432Z",
+  "engines": {
+    "chromium": {
+      "status": "passed",
+      "version": "158.0.8127.88",
+      "checks": [
+        {
+          "name": "All six customers, default, approved composition and inactive other actions",
+          "status": "passed"
+        },
+        {
+          "name": "Navigation starts seven-stage workflow; exact controlled boundaries and semantics",
+          "status": "passed"
+        },
+        {
+          "name": "Suggestion and typed entry points, known-domain routing, unsupported-domain clarification",
+          "status": "passed"
+        },
+        {
+          "name": "One run per customer; background continuation; all six isolated; repeated results retained",
+          "status": "passed"
+        },
+        {
+          "name": "Reset/reload cancel all runs without ghost completions",
+          "status": "passed"
+        },
+        {
+          "name": "Actual React unmount clears owner intervals and remount starts with no prior audit",
+          "status": "passed"
+        },
+        {
+          "name": "Profile menu identity, view-only rows, keyboard/outside dismissal and focus restoration",
+          "status": "passed"
+        },
+        {
+          "name": "Responsive composer/progress, drawer keyboard cycles, menu inside drawer, breakpoint cleanup",
+          "status": "passed"
+        },
+        {
+          "name": "A real elapsed-time run lasts21seconds and completes every stage without fake clocks",
+          "status": "passed"
+        },
+        {
+          "name": "Static subdirectory, local assets, hash navigation and no runtime/backend errors",
+          "status": "passed"
+        },
+        {
+          "name": "Canonical report URL, download transport and native/copy/manual/cancel sharing (isolated test-only PDF fixture)",
+          "status": "passed"
+        },
+        {
+          "name": "404/non-PDF report response uses explicit unavailable fallback without invented content",
+          "status": "passed"
+        }
+      ],
+      "errors": [],
+      "realTimingMs": 21494
+    },
+    "firefox": {
+      "status": "passed",
+      "version": "153.0",
+      "checks": [
+        {
+          "name": "All six customers, default, approved composition and inactive other actions",
+          "status": "passed"
+        },
+        {
+          "name": "Navigation starts seven-stage workflow; exact controlled boundaries and semantics",
+          "status": "passed"
+        },
+        {
+          "name": "Suggestion and typed entry points, known-domain routing, unsupported-domain clarification",
+          "status": "passed"
+        },
+        {
+          "name": "One run per customer; background continuation; all six isolated; repeated results retained",
+          "status": "passed"
+        },
+        {
+          "name": "Reset/reload cancel all runs without ghost completions",
+          "status": "passed"
+        },
+        {
+          "name": "Actual React unmount clears owner intervals and remount starts with no prior audit",
+          "status": "passed"
+        },
+        {
+          "name": "Profile menu identity, view-only rows, keyboard/outside dismissal and focus restoration",
+          "status": "passed"
+        },
+        {
+          "name": "Responsive composer/progress, drawer keyboard cycles, menu inside drawer, breakpoint cleanup",
+          "status": "passed"
+        },
+        {
+          "name": "A real elapsed-time run lasts21seconds and completes every stage without fake clocks",
+          "status": "passed"
+        },
+        {
+          "name": "Static subdirectory, local assets, hash navigation and no runtime/backend errors",
+          "status": "passed"
+        },
+        {
+          "name": "Canonical report URL, download transport and native/copy/manual/cancel sharing (isolated test-only PDF fixture)",
+          "status": "passed"
+        },
+        {
+          "name": "404/non-PDF report response uses explicit unavailable fallback without invented content",
+          "status": "passed"
+        }
+      ],
+      "errors": [],
+      "realTimingMs": 21086
+    },
+    "webkit": {
+      "status": "failed",
+      "version": "26.5",
+      "checks": [
+        {
+          "name": "All six customers, default, approved composition and inactive other actions",
+          "status": "passed"
+        },
+        {
+          "name": "Navigation starts seven-stage workflow; exact controlled boundaries and semantics",
+          "status": "passed"
+        },
+        {
+          "name": "Suggestion and typed entry points, known-domain routing, unsupported-domain clarification",
+          "status": "passed"
+        },
+        {
+          "name": "One run per customer; background continuation; all six isolated; repeated results retained",
+          "status": "passed"
+        },
+        {
+          "name": "Reset/reload cancel all runs without ghost completions",
+          "status": "passed"
+        },
+        {
+          "name": "Actual React unmount clears owner intervals and remount starts with no prior audit",
+          "status": "passed"
+        },
+        {
+          "name": "Profile menu identity, view-only rows, keyboard/outside dismissal and focus restoration",
+          "status": "passed"
+        },
+        {
+          "name": "Responsive composer/progress, drawer keyboard cycles, menu inside drawer, breakpoint cleanup",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(await p.getByLabel('Open navigation',{exact:true}).evaluate(e=>e===document.activeElement))\n",
+          "stack": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(await p.getByLabel('Open navigation',{exact:true}).evaluate(e=>e===document.activeElement))\n\n    at file:///Users/gregfields/Desktop/WSI%20Plus/tests/functional-acceptance.mjs:152:79\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at process.processImmediate (node:internal/timers:541:9)\n    at async check (file:///Users/gregfields/Desktop/WSI%20Plus/tests/functional-acceptance.mjs:58:37)\n    at async runEngine (file:///Users/gregfields/Desktop/WSI%20Plus/tests/functional-acceptance.mjs:144:2)\n    at async file:///Users/gregfields/Desktop/WSI%20Plus/tests/functional-acceptance.mjs:204:88"
+        },
+        {
+          "name": "A real elapsed-time run lasts21seconds and completes every stage without fake clocks",
+          "status": "passed"
+        },
+        {
+          "name": "Static subdirectory, local assets, hash navigation and no runtime/backend errors",
+          "status": "passed"
+        },
+        {
+          "name": "Canonical report URL, download transport and native/copy/manual/cancel sharing (isolated test-only PDF fixture)",
+          "status": "passed"
+        },
+        {
+          "name": "404/non-PDF report response uses explicit unavailable fallback without invented content",
+          "status": "passed"
+        }
+      ],
+      "errors": [],
+      "realTimingMs": 21473
+    }
+  },
+  "pdf": {
+    "status": "publication-dependency",
+    "url": "https://wsiventures.com/semi/img/auditreport.pdf",
+    "reason": "User authorized wiring the canonical URL before report publication. Transport fixtures cannot verify real report content."
+  },
+  "summary": {
+    "passed": 35,
+    "failed": 1,
+    "blocked": 1
+  },
+  "productionIndexSha256": "875d3a8ec1ed0a0ae25e56e3c0863f0e29d9433c3a8c7919a74bdcf709d578d9",
+  "lifecycleAppSourceSha256": "f81e641376ac13ac93a7fd37f5e83b451e51e38024e1a60fd733c2b7e538e7aa",
+  "finishedAt": "2026-11-26T21:03:49.857Z"
+}

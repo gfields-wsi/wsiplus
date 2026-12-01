@@ -1,0 +1,41 @@
+[
+  {
+    "engine": "chromium",
+    "status": "passed",
+    "url": "http://127.0.0.1:4173/auditreport.pdf",
+    "httpStatus": 200,
+    "contentType": "application/pdf",
+    "bytes": 134622,
+    "sha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195",
+    "downloadFilename": "WSI-SEO-Audit-Report.pdf",
+    "share": "Native-share argument captured locally; no external recipient",
+    "open": "Same verified bundled URL, target blank",
+    "externalRequests": []
+  },
+  {
+    "engine": "firefox",
+    "status": "passed",
+    "url": "http://127.0.0.1:4173/auditreport.pdf",
+    "httpStatus": 200,
+    "contentType": "application/pdf",
+    "bytes": 134622,
+    "sha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195",
+    "downloadFilename": "WSI-SEO-Audit-Report.pdf",
+    "share": "Native-share argument captured locally; no external recipient",
+    "open": "Same verified bundled URL, target blank",
+    "externalRequests": []
+  },
+  {
+    "engine": "webkit",
+    "status": "passed",
+    "url": "http://127.0.0.1:4173/auditreport.pdf",
+    "httpStatus": 200,
+    "contentType": "application/pdf",
+    "bytes": 134622,
+    "sha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195",
+    "downloadFilename": "WSI-SEO-Audit-Report.pdf",
+    "share": "Native-share argument captured locally; no external recipient",
+    "open": "Same verified bundled URL, target blank",
+    "externalRequests": []
+  }
+]

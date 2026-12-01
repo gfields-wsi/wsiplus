@@ -1,0 +1,172 @@
+{
+  "scope": "Focused annotation checks only; full66-group suite not rerun",
+  "startedAt": "2026-11-27T06:03:59.486Z",
+  "productionIndexSha256": "28d5a3bb93ce136cc5eb9b4b92039dd20cdae0108fa2257140589946b400b190",
+  "engines": {
+    "chromium": {
+      "checks": [
+        {
+          "name": "Custom customer dropdown: six choices, compact Outfit styling, anchored list, keyboard and outside dismissal",
+          "viewport": {
+            "width": 1792,
+            "height": 1105
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Avatar-anchored overlay: identical image coordinates/crop, no layout shift, Escape/outside/close and focus",
+          "viewport": {
+            "width": 1792,
+            "height": 1105
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Right-aligned You, bordered assistant reply, eight named hover tooltips and basic SEO/site completion",
+          "viewport": {
+            "width": 1792,
+            "height": 1105
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Custom customer dropdown: six choices, compact Outfit styling, anchored list, keyboard and outside dismissal",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Avatar-anchored overlay: identical image coordinates/crop, no layout shift, Escape/outside/close and focus",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Right-aligned You, bordered assistant reply, eight named hover tooltips and basic SEO/site completion",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "status": "passed"
+        }
+      ],
+      "version": "158.0.8127.88"
+    },
+    "firefox": {
+      "checks": [
+        {
+          "name": "Custom customer dropdown: six choices, compact Outfit styling, anchored list, keyboard and outside dismissal",
+          "viewport": {
+            "width": 1792,
+            "height": 1105
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Avatar-anchored overlay: identical image coordinates/crop, no layout shift, Escape/outside/close and focus",
+          "viewport": {
+            "width": 1792,
+            "height": 1105
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Right-aligned You, bordered assistant reply, eight named hover tooltips and basic SEO/site completion",
+          "viewport": {
+            "width": 1792,
+            "height": 1105
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Custom customer dropdown: six choices, compact Outfit styling, anchored list, keyboard and outside dismissal",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Avatar-anchored overlay: identical image coordinates/crop, no layout shift, Escape/outside/close and focus",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Right-aligned You, bordered assistant reply, eight named hover tooltips and basic SEO/site completion",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "status": "passed"
+        }
+      ],
+      "version": "153.0"
+    },
+    "webkit": {
+      "checks": [
+        {
+          "name": "Custom customer dropdown: six choices, compact Outfit styling, anchored list, keyboard and outside dismissal",
+          "viewport": {
+            "width": 1792,
+            "height": 1105
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Avatar-anchored overlay: identical image coordinates/crop, no layout shift, Escape/outside/close and focus",
+          "viewport": {
+            "width": 1792,
+            "height": 1105
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Right-aligned You, bordered assistant reply, eight named hover tooltips and basic SEO/site completion",
+          "viewport": {
+            "width": 1792,
+            "height": 1105
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Custom customer dropdown: six choices, compact Outfit styling, anchored list, keyboard and outside dismissal",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Avatar-anchored overlay: identical image coordinates/crop, no layout shift, Escape/outside/close and focus",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Right-aligned You, bordered assistant reply, eight named hover tooltips and basic SEO/site completion",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "status": "passed"
+        }
+      ],
+      "version": "26.5"
+    }
+  },
+  "summary": {
+    "passed": 18,
+    "failed": 0,
+    "blocked": 0
+  },
+  "finishedAt": "2026-11-27T06:04:20.703Z"
+}

@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "cases": 23949,
+  "passed": 23949,
+  "failed": 0,
+  "skipped": 0,
+  "groups": {
+    "catalog-information": {
+      "cases": 15330,
+      "passed": 15330,
+      "failed": 0
+    },
+    "information-meaning": {
+      "cases": 2520,
+      "passed": 2520,
+      "failed": 0
+    },
+    "execution-sites": {
+      "cases": 3360,
+      "passed": 3360,
+      "failed": 0
+    },
+    "refusal-and-type": {
+      "cases": 630,
+      "passed": 630,
+      "failed": 0
+    },
+    "context-traces": {
+      "cases": 576,
+      "passed": 576,
+      "failed": 0
+    },
+    "reference-boundaries": {
+      "cases": 160,
+      "passed": 160,
+      "failed": 0
+    },
+    "compound-questions": {
+      "cases": 1373,
+      "passed": 1373,
+      "failed": 0
+    }
+  },
+  "failures": [],
+  "corpusHash": "314ba3cf1a623c3ddefa84dce575fda07a7e7e1eedb3eae9db39a73a7a59d42c",
+  "timestamp": "2026-12-01T15:37:31.080Z"
+}

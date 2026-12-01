@@ -1,0 +1,173 @@
+[
+  {
+    "topic": "greeting",
+    "text": "Hello there, WSI+!",
+    "status": "passed",
+    "reply": "Hi! What are we working on today?"
+  },
+  {
+    "topic": "help",
+    "text": "Could I get a hand here?",
+    "status": "passed",
+    "reply": "Of course—how can I help?"
+  },
+  {
+    "topic": "help",
+    "text": "Not sure where to begin",
+    "status": "passed",
+    "reply": "Welcome! Tell me what we’re working on, ask a question, or choose a tool on the left. You’ll find the customer’s performance summary on the right."
+  },
+  {
+    "topic": "seo",
+    "text": "What’s SEO?",
+    "status": "passed",
+    "reply": "SEO means search engine optimization: helping search engines understand our pages so people can find useful content through search."
+  },
+  {
+    "topic": "rankings",
+    "text": "How can I improve rankings?",
+    "status": "passed",
+    "reply": "We can work on useful content, accessible pages, and clear navigation, but no one can guarantee a Google ranking. Which page and search query matter most to you?"
+  },
+  {
+    "topic": "robots",
+    "text": "Do I need robots.txt?",
+    "status": "passed",
+    "reply": "robots.txt manages crawler access to URLs. It isn’t a reliable way to hide a page from search results or protect private content."
+  },
+  {
+    "topic": "sitemap",
+    "text": "What goes in an XML sitemap?",
+    "status": "passed",
+    "reply": "A sitemap lists important URLs to help search engines discover them. It can be useful for large or hard-to-discover sites, but it doesn’t guarantee crawling, indexing, or rankings."
+  },
+  {
+    "topic": "canonical",
+    "text": "Is a canonical the same as a redirect?",
+    "status": "passed",
+    "reply": "A canonical indicates a preferred URL among similar pages; a redirect sends people and crawlers to another URL. They aren’t interchangeable, and Google may choose a different canonical."
+  },
+  {
+    "topic": "backlinks",
+    "text": "Should I buy backlinks?",
+    "status": "passed",
+    "reply": "Backlinks are links from other sites. Focus on useful content and legitimate relationships; buying links to manipulate rankings can violate Google’s spam policies."
+  },
+  {
+    "topic": "vitals",
+    "text": "What do Core Web Vitals measure?",
+    "status": "passed",
+    "reply": "Core Web Vitals measure loading, responsiveness, and visual stability: LCP, INP, and CLS. Let’s look at real-user measurements, where available, before choosing fixes."
+  },
+  {
+    "topic": "keywords",
+    "text": "How do I choose keywords?",
+    "status": "passed",
+    "reply": "Start with your audience’s questions and the words they use. Choose relevant topics and answer them clearly, without repeating keywords unnecessarily."
+  },
+  {
+    "topic": "conversion",
+    "text": "What counts as a conversion?",
+    "status": "passed",
+    "reply": "A conversion is a useful action, such as a purchase or enquiry. Let’s check that tracking works and agree on the action we want, then look at where people leave."
+  },
+  {
+    "topic": "ctr",
+    "text": "What is CTR?",
+    "status": "passed",
+    "reply": "CTR is clicks divided by impressions, expressed as a percentage. Whether it’s good depends on the channel, audience, and placement; there isn’t one universal benchmark."
+  },
+  {
+    "topic": "cpc",
+    "text": "How do I calculate CPC?",
+    "status": "passed",
+    "reply": "Average CPC is total click cost divided by clicks. CPA measures cost per conversion, so the two answer different questions."
+  },
+  {
+    "topic": "cpa",
+    "text": "What does CPA mean?",
+    "status": "passed",
+    "reply": "CPA is advertising cost divided by measured conversions. Customer acquisition cost can include wider sales and marketing expenses. Let’s first define the result we want to measure."
+  },
+  {
+    "topic": "roas",
+    "text": "Can you explain ROAS?",
+    "status": "passed",
+    "reply": "ROAS compares attributed revenue with ad spend. ROI also considers the relevant costs and profit. Neither tells the whole story without reliable attribution and a defined period."
+  },
+  {
+    "topic": "email",
+    "text": "How should we approach email marketing?",
+    "status": "passed",
+    "reply": "Let’s build the email around one useful message and a clear next step. Who will receive it, and what would you like them to do?"
+  },
+  {
+    "topic": "social",
+    "text": "How should I plan social media?",
+    "status": "passed",
+    "reply": "Let’s start with the audience and platform. What would you like people to understand or do after seeing the post?"
+  },
+  {
+    "topic": "paid-organic",
+    "text": "Paid versus organic: what is the difference?",
+    "status": "passed",
+    "reply": "Paid traffic comes from advertising; organic search traffic comes from unpaid search results. Their costs, timelines, and measurement differ. What’s your goal, and when do you need results?"
+  },
+  {
+    "topic": "guarantee",
+    "text": "Can you guarantee first place on Google?",
+    "status": "passed",
+    "reply": "We can work on useful content, accessible pages, and clear navigation, but no one can guarantee a Google ranking. Which page and search query matter most to you?"
+  },
+  {
+    "topic": "live-data",
+    "text": "What changed in my traffic yesterday?",
+    "status": "passed",
+    "reply": "We can investigate together, but I’d need the underlying data to identify a cause. Let’s compare dates, channels, pages, and queries, then check tracking and indexing. When did the drop begin?"
+  },
+  {
+    "topic": "named-info",
+    "text": "What is an SEO audit for Miik?",
+    "status": "passed",
+    "reply": "An SEO audit brings together checks of crawling, analytics, site health, content, links, authority, and benchmarks. I can guide us through that workflow and open the example report."
+  },
+  {
+    "topic": "ambiguous-info",
+    "text": "Does checking Miik start an audit?",
+    "status": "passed",
+    "reply": "An audit helps us review crawling, analytics, site health, content, links, authority, and benchmarks. We can discuss it first; asking a question won’t start an audit."
+  },
+  {
+    "topic": "url-question",
+    "text": "What would you review on pelacase.com?",
+    "status": "passed",
+    "reply": "An audit helps us review crawling, analytics, site health, content, links, authority, and benchmarks. We can discuss it first; asking a question won’t start an audit."
+  },
+  {
+    "text": "Run an SEO audit for Miik",
+    "status": "passed"
+  },
+  {
+    "text": "Please conduct an SEO audit",
+    "status": "passed"
+  },
+  {
+    "text": "Hi, audit Miik",
+    "status": "passed"
+  },
+  {
+    "text": "What is SEO?",
+    "pending": "customer",
+    "status": "passed"
+  },
+  {
+    "text": "What is a canonical URL?",
+    "pending": "customer",
+    "status": "passed"
+  },
+  {
+    "text": "How do I calculate ROAS?",
+    "pending": "customer",
+    "status": "passed"
+  }
+]

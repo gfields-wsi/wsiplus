@@ -1,0 +1,199 @@
+{
+  "startedAt": "2026-11-26T20:52:27.111Z",
+  "engines": {
+    "chromium": {
+      "status": "failed",
+      "version": "158.0.8127.88",
+      "checks": [
+        {
+          "name": "All six customers, default, approved composition and inactive other actions",
+          "status": "passed"
+        },
+        {
+          "name": "Navigation starts seven-stage workflow; exact controlled boundaries and semantics",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n"
+        },
+        {
+          "name": "Suggestion and typed entry points, known-domain routing, unsupported-domain clarification",
+          "status": "passed"
+        },
+        {
+          "name": "One run per customer; background continuation; all six isolated; repeated results retained",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n"
+        },
+        {
+          "name": "Reset/reload cancel all runs without ghost completions",
+          "status": "passed"
+        },
+        {
+          "name": "Actual React unmount clears owner intervals and remount starts with no prior audit",
+          "status": "passed"
+        },
+        {
+          "name": "Profile menu identity, view-only rows, keyboard/outside dismissal and focus restoration",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(await trigger.evaluate(e=>e===document.activeElement))\n"
+        },
+        {
+          "name": "Responsive composer/progress, drawer keyboard cycles, menu inside drawer, breakpoint cleanup",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: Composer visible at844×390"
+        },
+        {
+          "name": "A real elapsed-time run lasts21seconds and completes every stage without fake clocks",
+          "status": "passed"
+        },
+        {
+          "name": "Static subdirectory, local assets, hash navigation and no runtime/backend errors",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: blume logo loads"
+        },
+        {
+          "name": "Canonical report URL, download transport and native/copy/manual/cancel sharing (isolated test-only PDF fixture)",
+          "status": "passed"
+        },
+        {
+          "name": "404/non-PDF report response uses explicit unavailable fallback without invented content",
+          "status": "passed"
+        }
+      ],
+      "errors": [],
+      "realTimingMs": 21488
+    },
+    "firefox": {
+      "status": "failed",
+      "version": "153.0",
+      "checks": [
+        {
+          "name": "All six customers, default, approved composition and inactive other actions",
+          "status": "passed"
+        },
+        {
+          "name": "Navigation starts seven-stage workflow; exact controlled boundaries and semantics",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n"
+        },
+        {
+          "name": "Suggestion and typed entry points, known-domain routing, unsupported-domain clarification",
+          "status": "passed"
+        },
+        {
+          "name": "One run per customer; background continuation; all six isolated; repeated results retained",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n"
+        },
+        {
+          "name": "Reset/reload cancel all runs without ghost completions",
+          "status": "passed"
+        },
+        {
+          "name": "Actual React unmount clears owner intervals and remount starts with no prior audit",
+          "status": "passed"
+        },
+        {
+          "name": "Profile menu identity, view-only rows, keyboard/outside dismissal and focus restoration",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(await trigger.evaluate(e=>e===document.activeElement))\n"
+        },
+        {
+          "name": "Responsive composer/progress, drawer keyboard cycles, menu inside drawer, breakpoint cleanup",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: Composer visible at844×390"
+        },
+        {
+          "name": "A real elapsed-time run lasts21seconds and completes every stage without fake clocks",
+          "status": "passed"
+        },
+        {
+          "name": "Static subdirectory, local assets, hash navigation and no runtime/backend errors",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: blume logo loads"
+        },
+        {
+          "name": "Canonical report URL, download transport and native/copy/manual/cancel sharing (isolated test-only PDF fixture)",
+          "status": "passed"
+        },
+        {
+          "name": "404/non-PDF report response uses explicit unavailable fallback without invented content",
+          "status": "passed"
+        }
+      ],
+      "errors": [],
+      "realTimingMs": 21560
+    },
+    "webkit": {
+      "status": "failed",
+      "version": "26.5",
+      "checks": [
+        {
+          "name": "All six customers, default, approved composition and inactive other actions",
+          "status": "passed"
+        },
+        {
+          "name": "Navigation starts seven-stage workflow; exact controlled boundaries and semantics",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n"
+        },
+        {
+          "name": "Suggestion and typed entry points, known-domain routing, unsupported-domain clarification",
+          "status": "passed"
+        },
+        {
+          "name": "One run per customer; background continuation; all six isolated; repeated results retained",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n"
+        },
+        {
+          "name": "Reset/reload cancel all runs without ghost completions",
+          "status": "passed"
+        },
+        {
+          "name": "Actual React unmount clears owner intervals and remount starts with no prior audit",
+          "status": "passed"
+        },
+        {
+          "name": "Profile menu identity, view-only rows, keyboard/outside dismissal and focus restoration",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(await trigger.evaluate(e=>e===document.activeElement))\n"
+        },
+        {
+          "name": "Responsive composer/progress, drawer keyboard cycles, menu inside drawer, breakpoint cleanup",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: Composer visible at844×390"
+        },
+        {
+          "name": "A real elapsed-time run lasts21seconds and completes every stage without fake clocks",
+          "status": "passed"
+        },
+        {
+          "name": "Static subdirectory, local assets, hash navigation and no runtime/backend errors",
+          "status": "failed",
+          "error": "AssertionError [ERR_ASSERTION]: blume logo loads"
+        },
+        {
+          "name": "Canonical report URL, download transport and native/copy/manual/cancel sharing (isolated test-only PDF fixture)",
+          "status": "passed"
+        },
+        {
+          "name": "404/non-PDF report response uses explicit unavailable fallback without invented content",
+          "status": "passed"
+        }
+      ],
+      "errors": [],
+      "realTimingMs": 21464
+    }
+  },
+  "pdf": {
+    "status": "publication-dependency",
+    "url": "https://wsiventures.com/semi/img/auditreport.pdf",
+    "reason": "User authorized wiring the canonical URL before report publication. Transport fixtures cannot verify real report content."
+  },
+  "summary": {
+    "passed": 21,
+    "failed": 15,
+    "blocked": 1
+  },
+  "finishedAt": "2026-11-26T20:54:34.035Z"
+}

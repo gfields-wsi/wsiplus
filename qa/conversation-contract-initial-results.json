@@ -1,0 +1,2503 @@
+{
+  "version": 1,
+  "cases": 22086,
+  "passed": 21614,
+  "failed": 472,
+  "skipped": 0,
+  "groups": {
+    "catalog-information": {
+      "cases": 14840,
+      "passed": 14840,
+      "failed": 0
+    },
+    "information-meaning": {
+      "cases": 2520,
+      "passed": 2310,
+      "failed": 210
+    },
+    "execution-sites": {
+      "cases": 3360,
+      "passed": 3360,
+      "failed": 0
+    },
+    "refusal-and-type": {
+      "cases": 630,
+      "passed": 560,
+      "failed": 70
+    },
+    "context-traces": {
+      "cases": 576,
+      "passed": 384,
+      "failed": 192
+    },
+    "reference-boundaries": {
+      "cases": 160,
+      "passed": 160,
+      "failed": 0
+    }
+  },
+  "failures": [
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "WHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "WHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "WHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "WHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "WHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "WHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "WHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "What does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - WHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - WHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - WHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - WHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - WHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - WHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - WHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hi - What does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, WHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, WHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, WHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, WHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, WHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, WHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, WHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "hey, What does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! WHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! WHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! WHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! WHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! WHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! WHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! WHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hello! What does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - WHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - WHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - WHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - WHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - WHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - WHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - WHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Good morning WSI+ - What does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. WHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. WHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. WHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. WHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. WHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. WHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. WHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Howdy. What does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, WHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, WHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, WHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, WHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, WHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, WHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, WHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Bonjour, What does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, WHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, WHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, WHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, WHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, WHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, WHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, WHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hola WSI+, What does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — WHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — WHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — WHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — WHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — WHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — WHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — WHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hallo — What does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWHAT DOES CRAWLING MEAN?",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?!",
+      "state": "fresh",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWHAT DOES CRAWLING MEAN?",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?!",
+      "state": "focused",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWHAT DOES CRAWLING MEAN?",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?!",
+      "state": "offer",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWHAT DOES CRAWLING MEAN?",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?!",
+      "state": "deferred",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWHAT DOES CRAWLING MEAN?",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?!",
+      "state": "running",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWHAT DOES CRAWLING MEAN?",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?!",
+      "state": "stopped",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWHAT DOES CRAWLING MEAN?",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "information-meaning",
+      "input": "Hej\nWhat does crawling mean?!",
+      "state": "complete",
+      "expected": {
+        "action": "reply",
+        "meaning": "/crawl|fetch|discover/i"
+      },
+      "error": "The input was expected to not match the regular expression /missed what|misunderstood|haven.t.*understood|—|\\bprototype\\b/i. Input:\n\n'I may have missed what you meant. Could you say it another way?'\n"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "No SEO audit, please",
+      "state": "fresh",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "No SEO audit, please",
+      "state": "focused",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "No SEO audit, please",
+      "state": "offer",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "No SEO audit, please",
+      "state": "deferred",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "No SEO audit, please",
+      "state": "running",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "No SEO audit, please",
+      "state": "stopped",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "No SEO audit, please",
+      "state": "complete",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hi - No SEO audit, please",
+      "state": "fresh",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hi - No SEO audit, please",
+      "state": "focused",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hi - No SEO audit, please",
+      "state": "offer",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hi - No SEO audit, please",
+      "state": "deferred",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hi - No SEO audit, please",
+      "state": "running",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hi - No SEO audit, please",
+      "state": "stopped",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hi - No SEO audit, please",
+      "state": "complete",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "hey, No SEO audit, please",
+      "state": "fresh",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "hey, No SEO audit, please",
+      "state": "focused",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "hey, No SEO audit, please",
+      "state": "offer",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "hey, No SEO audit, please",
+      "state": "deferred",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "hey, No SEO audit, please",
+      "state": "running",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "hey, No SEO audit, please",
+      "state": "stopped",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "hey, No SEO audit, please",
+      "state": "complete",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hello! No SEO audit, please",
+      "state": "fresh",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hello! No SEO audit, please",
+      "state": "focused",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hello! No SEO audit, please",
+      "state": "offer",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hello! No SEO audit, please",
+      "state": "deferred",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hello! No SEO audit, please",
+      "state": "running",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hello! No SEO audit, please",
+      "state": "stopped",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Hello! No SEO audit, please",
+      "state": "complete",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Good morning WSI+ - No SEO audit, please",
+      "state": "fresh",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Good morning WSI+ - No SEO audit, please",
+      "state": "focused",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Good morning WSI+ - No SEO audit, please",
+      "state": "offer",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Good morning WSI+ - No SEO audit, please",
+      "state": "deferred",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Good morning WSI+ - No SEO audit, please",
+      "state": "running",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Good morning WSI+ - No SEO audit, please",
+      "state": "stopped",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Good morning WSI+ - No SEO audit, please",
+      "state": "complete",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Howdy. No SEO audit, please",
+      "state": "fresh",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Howdy. No SEO audit, please",
+      "state": "focused",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Howdy. No SEO audit, please",
+      "state": "offer",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Howdy. No SEO audit, please",
+      "state": "deferred",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    },
+    {
+      "group": "refusal-and-type",
+      "input": "Howdy. No SEO audit, please",
+      "state": "running",
+      "expected": {
+        "noExecution": true
+      },
+      "error": "Expected \"actual\" to be strictly unequal to:\n\n'audit'"
+    }
+  ],
+  "corpusHash": "a0faa220c45382a954d4e1d8f9b8e8e8a0b4c85c28a24de45819c7977e25acb9",
+  "timestamp": "2026-11-30T17:13:40.312Z"
+}

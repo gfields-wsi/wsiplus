@@ -1,0 +1,236 @@
+[
+  {
+    "width": 1920,
+    "height": 1080,
+    "measurements": [
+      {
+        "selector": ".chat",
+        "width": 960,
+        "height": 1080,
+        "font": "16px",
+        "padding": "62px 40px 0px",
+        "radius": "10px",
+        "gap": "normal"
+      },
+      {
+        "selector": ".composer",
+        "width": 760,
+        "height": 76,
+        "font": "16px",
+        "padding": "12px 13px 12px 26px",
+        "radius": "30px",
+        "gap": "16px"
+      },
+      {
+        "selector": ".composer textarea",
+        "width": 654,
+        "height": 38,
+        "font": "16px",
+        "padding": "7px 0px",
+        "radius": "0px",
+        "gap": "normal"
+      },
+      {
+        "selector": ".submit",
+        "width": 49,
+        "height": 49,
+        "font": "16px",
+        "padding": "1px 6px",
+        "radius": "50%",
+        "gap": "normal"
+      },
+      {
+        "selector": ".suggestions",
+        "width": 760,
+        "height": 150,
+        "font": "16px",
+        "padding": "0px",
+        "radius": "0px",
+        "gap": "24px"
+      },
+      {
+        "selector": ".suggestions button",
+        "width": 190,
+        "height": 150,
+        "font": "16px",
+        "padding": "1px 6px",
+        "radius": "40px",
+        "gap": "24px"
+      },
+      {
+        "selector": ".suggestions button",
+        "width": 190,
+        "height": 150,
+        "font": "16px",
+        "padding": "1px 6px",
+        "radius": "40px",
+        "gap": "24px"
+      },
+      {
+        "selector": ".suggestions button",
+        "width": 190,
+        "height": 150,
+        "font": "16px",
+        "padding": "1px 6px",
+        "radius": "40px",
+        "gap": "24px"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "measurements": [
+      {
+        "selector": ".chat",
+        "width": 720,
+        "height": 900,
+        "font": "16px",
+        "padding": "45px 40px 0px",
+        "radius": "10px",
+        "gap": "normal"
+      },
+      {
+        "selector": ".composer",
+        "width": 640,
+        "height": 76,
+        "font": "16px",
+        "padding": "12px 13px 12px 25px",
+        "radius": "30px",
+        "gap": "16px"
+      },
+      {
+        "selector": ".composer textarea",
+        "width": 535,
+        "height": 38,
+        "font": "16px",
+        "padding": "7px 0px",
+        "radius": "0px",
+        "gap": "normal"
+      },
+      {
+        "selector": ".submit",
+        "width": 49,
+        "height": 49,
+        "font": "16px",
+        "padding": "1px 6px",
+        "radius": "50%",
+        "gap": "normal"
+      },
+      {
+        "selector": ".suggestions",
+        "width": 640,
+        "height": 145,
+        "font": "16px",
+        "padding": "0px",
+        "radius": "0px",
+        "gap": "12px"
+      },
+      {
+        "selector": ".suggestions button",
+        "width": 190,
+        "height": 145,
+        "font": "16px",
+        "padding": "1px 6px",
+        "radius": "30px",
+        "gap": "14px"
+      },
+      {
+        "selector": ".suggestions button",
+        "width": 190,
+        "height": 145,
+        "font": "16px",
+        "padding": "1px 6px",
+        "radius": "30px",
+        "gap": "14px"
+      },
+      {
+        "selector": ".suggestions button",
+        "width": 190,
+        "height": 145,
+        "font": "16px",
+        "padding": "1px 6px",
+        "radius": "30px",
+        "gap": "14px"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "measurements": [
+      {
+        "selector": ".chat",
+        "width": 390,
+        "height": 844,
+        "font": "16px",
+        "padding": "82px 22px 0px",
+        "radius": "0px",
+        "gap": "normal"
+      },
+      {
+        "selector": ".composer",
+        "width": 346,
+        "height": 62,
+        "font": "16px",
+        "padding": "9px 10px 9px 18px",
+        "radius": "24px",
+        "gap": "10px"
+      },
+      {
+        "selector": ".composer textarea",
+        "width": 266,
+        "height": 38,
+        "font": "16px",
+        "padding": "7px 0px",
+        "radius": "0px",
+        "gap": "normal"
+      },
+      {
+        "selector": ".submit",
+        "width": 40,
+        "height": 40,
+        "font": "16px",
+        "padding": "1px 6px",
+        "radius": "50%",
+        "gap": "normal"
+      },
+      {
+        "selector": ".suggestions",
+        "width": 346,
+        "height": 163,
+        "font": "16px",
+        "padding": "0px",
+        "radius": "0px",
+        "gap": "8px"
+      },
+      {
+        "selector": ".suggestions button",
+        "width": 346,
+        "height": 49,
+        "font": "16px",
+        "padding": "0px 18px",
+        "radius": "17px",
+        "gap": "15px"
+      },
+      {
+        "selector": ".suggestions button",
+        "width": 346,
+        "height": 49,
+        "font": "16px",
+        "padding": "0px 18px",
+        "radius": "17px",
+        "gap": "15px"
+      },
+      {
+        "selector": ".suggestions button",
+        "width": 346,
+        "height": 49,
+        "font": "16px",
+        "padding": "0px 18px",
+        "radius": "17px",
+        "gap": "15px"
+      }
+    ]
+  }
+]

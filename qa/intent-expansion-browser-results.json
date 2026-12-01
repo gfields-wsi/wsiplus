@@ -1,0 +1,50 @@
+[
+  {
+    "engine": "chromium",
+    "width": 1920,
+    "status": "passed",
+    "pdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195",
+    "open": "Actual popup observed; same bundled URL captured",
+    "share": "native share argument captured locally"
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "status": "passed",
+    "pdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195",
+    "open": "Actual popup observed; same bundled URL captured",
+    "share": "native share argument captured locally"
+  },
+  {
+    "engine": "firefox",
+    "width": 1920,
+    "status": "passed",
+    "pdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195",
+    "open": "Actual popup observed; same bundled URL captured",
+    "share": "native share argument captured locally"
+  },
+  {
+    "engine": "firefox",
+    "width": 390,
+    "status": "passed",
+    "pdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195",
+    "open": "Actual popup observed; same bundled URL captured",
+    "share": "native share argument captured locally"
+  },
+  {
+    "engine": "webkit",
+    "width": 1920,
+    "status": "passed",
+    "pdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195",
+    "open": "Actual popup observed; same bundled URL captured",
+    "share": "native share argument captured locally"
+  },
+  {
+    "engine": "webkit",
+    "width": 390,
+    "status": "passed",
+    "pdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195",
+    "open": "Actual popup observed; same bundled URL captured",
+    "share": "native share argument captured locally"
+  }
+]

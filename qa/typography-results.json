@@ -1,0 +1,1388 @@
+[
+  {
+    "width": 1920,
+    "selector": ".navigation nav button,.nav-bottom>button",
+    "data": [
+      {
+        "text": "Find New Prospects",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Schedule Outbound",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Add Account Context",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Conduct SEO Audit",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Get Account Summary",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Support",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Billing",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Settings",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".composer textarea",
+    "data": [
+      {
+        "text": "",
+        "size": 16,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".identity strong",
+    "data": [
+      {
+        "text": "WSI+",
+        "size": 20,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".agent-status",
+    "data": [
+      {
+        "text": "Is Ready",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".customer-trigger",
+    "data": [
+      {
+        "text": "pelacase.com",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".section-heading h2",
+    "data": [
+      {
+        "text": "Top Purchases",
+        "size": 16,
+        "weight": "500",
+        "clipped": false
+      },
+      {
+        "text": "Sales Performance",
+        "size": 16,
+        "weight": "500",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".card-title",
+    "data": [
+      {
+        "text": "Web Traffic",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Top Visiting Agents",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Monthly Revenue",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".bars>div>span",
+    "data": [
+      {
+        "text": "S",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "M",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "T",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "W",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "T",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "F",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "S",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".revenue-value",
+    "data": [
+      {
+        "text": "$62,849.71",
+        "size": 24,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".metric-change",
+    "data": [
+      {
+        "text": "16%",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".profile-flyout li",
+    "data": [
+      {
+        "text": "Profile",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "WSI Directory",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Switch Accounts",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Sign Out",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".profile-menu-identity strong",
+    "data": [
+      {
+        "text": "John Smith",
+        "size": 18,
+        "weight": "600",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".profile-menu-identity>div>span",
+    "data": [
+      {
+        "text": "jsmith@wsi.ai",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": "dialog .dialog-heading h2",
+    "data": [
+      {
+        "text": "Switch Accounts",
+        "size": 20,
+        "weight": "500",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": "dialog .account-panel>strong",
+    "data": [
+      {
+        "text": "John Smith",
+        "size": 18,
+        "weight": "700",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": "dialog .account-panel>span",
+    "data": [
+      {
+        "text": "jsmith@wsi.ai",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": "dialog p",
+    "data": [
+      {
+        "text": "This is the account configured for this prototype.",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": "dialog .reset-button",
+    "data": [
+      {
+        "text": "Continue as John Smith",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": "dialog .plan-badge",
+    "data": [
+      {
+        "text": "SAMPLE PLAN",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": "dialog p.muted",
+    "data": [
+      {
+        "text": "Illustrative billing details. There is no active subscription or payment processing.",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": "dialog .setting-row>span",
+    "data": [
+      {
+        "text": "Reduce motionUse a still mascot and disable transitions.",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".message-author",
+    "data": [
+      {
+        "text": "You",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".audit-compact h2",
+    "data": [
+      {
+        "text": "Conducting SEO Audit",
+        "size": 18,
+        "weight": "500",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".audit-stage-label",
+    "data": [
+      {
+        "text": "Crawling & Scanning",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Reviewing Analytics",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Auditing Health UX",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Evaluating Content",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Inspecting Links & Structure",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Assessing Off-Page Authority",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Benchmarking",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".audit-overall-label",
+    "data": [
+      {
+        "text": "Step 1 of 70%",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "selector": ".audit-report-link",
+    "data": [
+      {
+        "text": "SEO Audit Reportpelacase.com",
+        "size": 18,
+        "weight": "600",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".navigation nav button,.nav-bottom>button",
+    "data": [
+      {
+        "text": "Find New Prospects",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Schedule Outbound",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Add Account Context",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Conduct SEO Audit",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Get Account Summary",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Support",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Billing",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Settings",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".composer textarea",
+    "data": [
+      {
+        "text": "",
+        "size": 16,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".identity strong",
+    "data": [
+      {
+        "text": "WSI+",
+        "size": 20,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".agent-status",
+    "data": [
+      {
+        "text": "Is Ready",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".customer-trigger",
+    "data": [
+      {
+        "text": "pelacase.com",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".section-heading h2",
+    "data": [
+      {
+        "text": "Top Purchases",
+        "size": 16,
+        "weight": "500",
+        "clipped": false
+      },
+      {
+        "text": "Sales Performance",
+        "size": 16,
+        "weight": "500",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".card-title",
+    "data": [
+      {
+        "text": "Web Traffic",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Top Visiting Agents",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Monthly Revenue",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".bars>div>span",
+    "data": [
+      {
+        "text": "S",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "M",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "T",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "W",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "T",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "F",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "S",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".revenue-value",
+    "data": [
+      {
+        "text": "$62,849.71",
+        "size": 24,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".metric-change",
+    "data": [
+      {
+        "text": "16%",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".profile-flyout li",
+    "data": [
+      {
+        "text": "Profile",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "WSI Directory",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Switch Accounts",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Sign Out",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".profile-menu-identity strong",
+    "data": [
+      {
+        "text": "John Smith",
+        "size": 18,
+        "weight": "600",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".profile-menu-identity>div>span",
+    "data": [
+      {
+        "text": "jsmith@wsi.ai",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": "dialog .dialog-heading h2",
+    "data": [
+      {
+        "text": "Switch Accounts",
+        "size": 20,
+        "weight": "500",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": "dialog .account-panel>strong",
+    "data": [
+      {
+        "text": "John Smith",
+        "size": 18,
+        "weight": "700",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": "dialog .account-panel>span",
+    "data": [
+      {
+        "text": "jsmith@wsi.ai",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": "dialog p",
+    "data": [
+      {
+        "text": "This is the account configured for this prototype.",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": "dialog .reset-button",
+    "data": [
+      {
+        "text": "Continue as John Smith",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": "dialog .plan-badge",
+    "data": [
+      {
+        "text": "SAMPLE PLAN",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": "dialog p.muted",
+    "data": [
+      {
+        "text": "Illustrative billing details. There is no active subscription or payment processing.",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": "dialog .setting-row>span",
+    "data": [
+      {
+        "text": "Reduce motionUse a still mascot and disable transitions.",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".message-author",
+    "data": [
+      {
+        "text": "You",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".audit-compact h2",
+    "data": [
+      {
+        "text": "Conducting SEO Audit",
+        "size": 18,
+        "weight": "500",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".audit-stage-label",
+    "data": [
+      {
+        "text": "Crawling & Scanning",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Reviewing Analytics",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Auditing Health UX",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Evaluating Content",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Inspecting Links & Structure",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Assessing Off-Page Authority",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Benchmarking",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".audit-overall-label",
+    "data": [
+      {
+        "text": "Step 1 of 70%",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "selector": ".audit-report-link",
+    "data": [
+      {
+        "text": "SEO Audit Reportpelacase.com",
+        "size": 18,
+        "weight": "600",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".navigation nav button,.nav-bottom>button",
+    "data": [
+      {
+        "text": "Find New Prospects",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Schedule Outbound",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Add Account Context",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Conduct SEO Audit",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Get Account Summary",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Support",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Billing",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      },
+      {
+        "text": "Settings",
+        "size": 14,
+        "weight": "300",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".composer textarea",
+    "data": [
+      {
+        "text": "",
+        "size": 16,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".identity strong",
+    "data": [
+      {
+        "text": "WSI+",
+        "size": 20,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".agent-status",
+    "data": [
+      {
+        "text": "Is Ready",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".customer-trigger",
+    "data": [
+      {
+        "text": "pelacase.com",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".section-heading h2",
+    "data": [
+      {
+        "text": "Top Purchases",
+        "size": 16,
+        "weight": "500",
+        "clipped": false
+      },
+      {
+        "text": "Sales Performance",
+        "size": 16,
+        "weight": "500",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".card-title",
+    "data": [
+      {
+        "text": "Web Traffic",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Top Visiting Agents",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Monthly Revenue",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".bars>div>span",
+    "data": [
+      {
+        "text": "S",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "M",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "T",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "W",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "T",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "F",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "S",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".revenue-value",
+    "data": [
+      {
+        "text": "$62,849.71",
+        "size": 24,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".metric-change",
+    "data": [
+      {
+        "text": "16%",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".profile-flyout li",
+    "data": [
+      {
+        "text": "Profile",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "WSI Directory",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Switch Accounts",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Sign Out",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".profile-menu-identity strong",
+    "data": [
+      {
+        "text": "John Smith",
+        "size": 18,
+        "weight": "600",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".profile-menu-identity>div>span",
+    "data": [
+      {
+        "text": "jsmith@wsi.ai",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": "dialog .dialog-heading h2",
+    "data": [
+      {
+        "text": "Switch Accounts",
+        "size": 20,
+        "weight": "500",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": "dialog .account-panel>strong",
+    "data": [
+      {
+        "text": "John Smith",
+        "size": 18,
+        "weight": "700",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": "dialog .account-panel>span",
+    "data": [
+      {
+        "text": "jsmith@wsi.ai",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": "dialog p",
+    "data": [
+      {
+        "text": "This is the account configured for this prototype.",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": "dialog .reset-button",
+    "data": [
+      {
+        "text": "Continue as John Smith",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": "dialog .plan-badge",
+    "data": [
+      {
+        "text": "SAMPLE PLAN",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": "dialog p.muted",
+    "data": [
+      {
+        "text": "Illustrative billing details. There is no active subscription or payment processing.",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": "dialog .setting-row>span",
+    "data": [
+      {
+        "text": "Reduce motionUse a still mascot and disable transitions.",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".message-author",
+    "data": [
+      {
+        "text": "You",
+        "size": 12,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".audit-compact h2",
+    "data": [
+      {
+        "text": "Conducting SEO Audit",
+        "size": 18,
+        "weight": "500",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".audit-stage-label",
+    "data": [
+      {
+        "text": "Crawling & Scanning",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Reviewing Analytics",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Auditing Health UX",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Evaluating Content",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Inspecting Links & Structure",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Assessing Off-Page Authority",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      },
+      {
+        "text": "Benchmarking",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".audit-overall-label",
+    "data": [
+      {
+        "text": "Step 1 of 70%",
+        "size": 14,
+        "weight": "400",
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "selector": ".audit-report-link",
+    "data": [
+      {
+        "text": "SEO Audit Reportpelacase.com",
+        "size": 18,
+        "weight": "600",
+        "clipped": false
+      }
+    ]
+  }
+]

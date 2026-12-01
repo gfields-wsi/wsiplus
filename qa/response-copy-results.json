@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Selected-site proposal matches confirmation despite stale named target",
+    "status": "passed"
+  },
+  {
+    "name": "Unsupported or conflicting domains cannot consent to fallback",
+    "status": "passed"
+  },
+  {
+    "name": "Fresh yes, greetings and informational questions do not execute",
+    "status": "passed"
+  },
+  {
+    "name": "Core/catalog wording omits old customer-order copy and unresolved substitutions",
+    "status": "passed"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "engine": "chromium",
+    "width": 1920,
+    "status": "passed",
+    "bundledPdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195"
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "status": "passed",
+    "bundledPdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195"
+  },
+  {
+    "engine": "firefox",
+    "width": 1920,
+    "status": "passed",
+    "bundledPdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195"
+  },
+  {
+    "engine": "firefox",
+    "width": 390,
+    "status": "passed",
+    "bundledPdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195"
+  },
+  {
+    "engine": "webkit",
+    "width": 1920,
+    "status": "passed",
+    "bundledPdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195"
+  },
+  {
+    "engine": "webkit",
+    "width": 390,
+    "status": "passed",
+    "bundledPdfSha256": "2a5b7ae63a535c4b29dbc59494ab8ae74887d657cfa445b45aa6da06556e3195"
+  }
+]
