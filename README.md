@@ -2,8 +2,19 @@
 
 ![WSI+ desktop browser experience](WSI_plus_UX.png)
 
-
 A browser-based digital marketing assistant with a rules-based conversation system and a simulated SEO audit workflow. It runs as a static React application. No LLM API, backend, database or authentication server is required.
+
+## Technology and architecture
+
+- **TypeScript / JavaScript**: Application logic, conversation routing, and session state.
+- **React 19**: Interactive interface and reusable components.
+- **HTML and CSS**: Three-pane layout, styling, animations, and responsive design.
+- **Vite 6**: Development server and production build.
+- **Phosphor Icons**: Interface icons.
+- **Outfit**: Typography.
+- **Node.js test runner**: Automated logic tests.
+- **Playwright**: Automated browser testing, including Chrome/Chromium and WebKit. The latest panel alignment checks ran in Chrome and WebKit.
+- **Conversation system**: Lightweight, rules-based intent recognition, predefined responses, contextual follow-ups, fallbacks, and retries. It runs entirely in the frontend without an LLM or backend. Session state changes during a conversation and clears on refresh.
 
 ## Develop
 
