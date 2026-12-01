@@ -1,5 +1,8 @@
 # WSI+
 
+![WSI+ desktop browser experience](WSI_plus_UX.png)
+
+
 A browser-based digital marketing assistant with a rules-based conversation system and a simulated SEO audit workflow. It runs as a static React application. No LLM API, backend, database or authentication server is required.
 
 ## Develop
