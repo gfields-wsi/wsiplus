@@ -368,7 +368,7 @@ export const expandedSeoCards:PromptCard[]=[
   "examples": [
     "How long does an SEO audit take?"
   ],
-  "response": "The audit takes about 21 seconds. I’ll show its progress and bring up the report when it’s ready.",
+  "response": "The time depends on the website. I’ll show our progress and bring up the report when it’s ready.",
   "followup": "The progress card shows each stage. We can stop a running task using the square Stop button.",
   "source": "Application behaviour: src/audit.ts"
 ,"patterns":[/\bhow (?:long|much time).*(?:audit|audit take)|how fast.*report|audit.*long time\b/]} ,

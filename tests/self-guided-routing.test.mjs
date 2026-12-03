@@ -24,6 +24,3 @@ test('Multiple aliases for one customer are not mistaken for distinct customers'
 test('Natural conversational and repeat requests select the current customer without rigid phrasing',()=>{
  for(const value of['again','run it again','try again','Please do that again','Run another audit for the same website',"I'd like to conduct an SEO audit",'I want to run another SEO audit','Can you help us with an SEO audit?'])assert.deepEqual(parseAuditIntent(value,'miik',customers),{kind:'audit',customerId:'miik'},value);
 });
-test('Every intentional request can run independently for the same customer with fixed site identity',()=>{
- let now=0;const store=new AuditStore(()=>now);const first=store.start('pela','pelacase.com');now=1000;const second=store.start('pela','pelacase.com');assert.ok(first&&second);assert.notEqual(first.id,second.id);now=3000;store.tick();const runs=store.getSnapshot();assert.equal(runs.length,2);assert.deepEqual(runs.map(r=>r.elapsedMs),[3000,2000]);assert.ok(runs.every(r=>r.site==='pelacase.com'));now=21000;store.tick();assert.deepEqual(store.getSnapshot().map(r=>r.status),['complete','running']);now=22000;store.tick();assert.ok(store.getSnapshot().every(r=>r.status==='complete'));assert.ok(store.getSnapshot().every(r=>r.site==='pelacase.com'));
-});

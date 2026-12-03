@@ -4,7 +4,7 @@ import { followupIntent, questionParts, questionPurpose, type QuestionPurpose } 
 import { stripGreetingPrefix, isInformationalRequest, resolveAuditReference, isAuditDecline, hasAuditExecutionIntent, hasUnresolvedWebsiteTarget } from './languageInput.ts';
 import { assistantResponse, assistantResponses } from './assistantResponses.ts';
 import { findPromptCard, promptCards, normalisePrompt } from './promptLibrary.ts';
-import { AUDIT_STAGES, activeStage, parseAuditIntent, unsupportedAuditType } from './audit.ts';
+import { AUDIT_STAGES, activeStage, isAuditUrl, requestedAuditUrl, parseAuditIntent, unsupportedAuditType } from './audit.ts';
 import type { AuditRun, RoutingCustomer } from './audit.ts';
 type PendingAudit = Extract<ReturnType<typeof parseAuditIntent>,{kind:'audit'}>;
 type UnmatchedTurn={utterance:string;site:string;precedingResponse?:string};
@@ -40,8 +40,25 @@ export function converse(value:string, selectedId:string, customers:readonly Rou
  }
  const next={turn:(memory.turn||0)+1,misses:0,unmatched:memory.unmatched};
  const reply=(text:string,pending?:ConversationMemory['pending']):ConversationResult=>({action:'reply',text:text.replaceAll('—', ', '),memory:{...next,questionPurpose:purpose||memory.questionPurpose,auditDiscussion:memory.auditDiscussion,topic:memory.topic,recentTopics:memory.recentTopics,topicFamily:memory.topicFamily,targetId:memory.targetId,site:memory.site,lastResponseId:assistantResponses.find(item=>new RegExp('^'+item.text.split(/\{\{\d+\}\}/).map(part=>part.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('[\\s\\S]*')+'$').test(text))?.id,pending,...(pending==='offer'||pending==='goal'?{targetId:target.id,site:memory.site,...(memory.pendingAudit?{pendingAudit:memory.pendingAudit}:{})}:{})}});
- const audit=(customerId:string,site?:string):ConversationResult=>({action:'audit',customerId,text:assistantResponse('R044',site||customers.find(c=>c.id===customerId)!.domain),...(site?{site}:{}),memory:{...next,topic:'audit-scope',topicFamily:'audit',targetId:customerId,site:site||customers.find(c=>c.id===customerId)!.domain}});
- const fromIntent=(intent:Extract<ReturnType<typeof parseAuditIntent>,{kind:'audit'}>):ConversationResult=>({...intent,action:'audit',text:intent.targets?.length?assistantResponse('R045'):assistantResponse('R044',intent.site||customers.find(c=>c.id===intent.customerId)!.domain),memory:{...next,topic:'audit-scope',topicFamily:'audit',targetId:intent.customerId,site:intent.site||customers.find(c=>c.id===intent.customerId)!.domain}});
+ const askForUrl=():ConversationResult=>{
+  const result=reply('Certainly. Can you share the URL (like example.com)?');
+  result.memory.topic='audit-scope';result.memory.topicFamily='audit';
+  result.memory.site=undefined;result.memory.targetId=undefined;
+  delete result.memory.pendingAudit;delete result.memory.pending;
+  result.memory.auditDiscussion={needsTarget:true,actionRequested:true};return result;
+ };
+ const validTarget=(site:string)=>isAuditUrl(site)&&isAuditUrl(requestedAuditUrl(raw,site))&&
+  (raw.match(/\b[a-z][a-z0-9+.-]*:\/\/[^\s<>"',;)]*/gi)||[]).every(isAuditUrl);
+ const audit=(customerId:string,site?:string):ConversationResult=>{
+  const resolved=site||customers.find(c=>c.id===customerId)!.domain;
+  if(!validTarget(resolved))return askForUrl();
+  return {action:'audit',customerId,text:assistantResponse('R044',resolved),...(site?{site}:{}),memory:{...next,topic:'audit-scope',topicFamily:'audit',targetId:customerId,site:resolved}};
+ };
+ const fromIntent=(intent:Extract<ReturnType<typeof parseAuditIntent>,{kind:'audit'}>):ConversationResult=>{
+  const sites=intent.targets?.map(t=>t.site)||[intent.site||customers.find(c=>c.id===intent.customerId)!.domain];
+  if(!sites.every(validTarget))return askForUrl();
+  return {...intent,action:'audit',text:intent.targets?.length?assistantResponse('R045'):assistantResponse('R044',sites[0]),memory:{...next,topic:'audit-scope',topicFamily:'audit',targetId:intent.customerId,site:sites[0]}};
+ };
  const yes=/^(?:yes|yep|yeah|sure|ok|okay|absolutely|go ahead|do it|sounds good|that sounds good|let's do it)(?:\s*,?\s*please)?$/;
  const repair=():ConversationResult=>{const result=reply(assistantResponse((memory.misses||0)>0?'R048':'R047'),memory.pendingAudit?'offer':undefined);result.memory.misses=(memory.misses||0)+1;result.memory.unmatched=[...(memory.unmatched||[]),{utterance:raw,site:memory.site||target.domain,precedingResponse:memory.lastResponseId}].slice(-20);return result};
  const no=/^(?:no|nope|not now|no thanks|no thank you|maybe later|never mind|nevermind)$/;
@@ -57,12 +74,13 @@ export function converse(value:string, selectedId:string, customers:readonly Rou
   const site=requestedSite||target.domain;
   const reportRun=selectReportRun(runs,requestedSite,target.id);
   if(reportIntent==='guidance'){
-   const message=reportRun?.status==='complete'?reportMessage('ready',{site:reportRun.site}):reportMessage('guidance');
+   const message=(reportRun?.status==='complete'||reportRun?.status==='partial')?reportMessage('ready',{site:reportRun.site}):reportMessage('guidance');
    const result=reply(message);result.memory.topic='report-sharing';result.memory.topicFamily='audit';result.memory.site=reportRun?.site||site;result.memory.targetId=reportRun?.customerId||target.id;return result;
   }
   if(!reportRun)return reply(reportMessage('missing',{site}));
-  if(reportRun.status!=='complete')return reply(reportMessage(reportRun.status==='running'?'running':'stopped',{site:reportRun.site}));
-  if(reportIntent==='summary')return reply(reportMessage('summary',{site:reportRun.site}));
+  if(reportRun.status==='failed')return reply(reportRun.error||'That audit could not finish. We can try it again.');
+  if(reportRun.status!=='complete'&&reportRun.status!=='partial')return reply(reportMessage(reportRun.status==='running'?'running':'stopped',{site:reportRun.site}));
+  if(reportIntent==='summary')return reply(reportRun.summary||reportMessage('summary',{site:reportRun.site}));
   const result=reply(reportMessage(reportIntent,{site:reportRun.site}));
   return {action:'report',operation:reportIntent,runId:reportRun.id,text:reportMessage(reportIntent,{site:reportRun.site}),memory:result.memory};
  }

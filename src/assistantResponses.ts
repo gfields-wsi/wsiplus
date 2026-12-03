@@ -114,7 +114,7 @@ export const assistantResponses = [
   },
   {
     "id": "R015",
-    "text": "The audit takes about 21 seconds. I’ll show its progress and bring up the report when it’s ready.",
+    "text": "The time depends on the website. I’ll show our progress and bring up the report when it’s ready.",
     "variables": [],
     "source": "src/conversation.ts",
     "line": 49,
@@ -332,7 +332,7 @@ export const assistantResponses = [
 ,
 {
   "id": "R044",
-  "text": "On it! I’m starting the SEO audit for {{1}} now. I’ll bring up the report when it’s ready.",
+  "text": "On it! I’m starting the SEO audit for {{1}} now.",
   "variables": [],
   "source": "src/conversation.ts",
   "line": 0,

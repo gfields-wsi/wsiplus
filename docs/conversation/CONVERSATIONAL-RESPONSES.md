@@ -68,7 +68,7 @@ SEO means search engine optimization. It helps search engines understand your pa
 
 ## R015 — Audit duration
 
-The audit takes about 21 seconds. I’ll show its progress and bring up the report when it’s ready.
+The time depends on the website. I’ll show our progress and bring up the report when it’s ready.
 
 ## R016 — Audit scope explanation
 
@@ -172,7 +172,7 @@ No problem. We can take things at your pace.
 
 ## R044 — Starting a single audit
 
-On it! I’m starting the SEO audit for {{1}} now. I’ll bring up the report when it’s ready.
+On it! I’m starting the SEO audit for {{1}} now.
 
 Variables: {{1}} = audit website.
 
@@ -864,7 +864,7 @@ We can consider what has changed, which pages matter most, and whether there’s
 
 ## P080-reply — audit-duration: How long does an SEO audit take?
 
-The audit takes about 21 seconds. I’ll show its progress and bring up the report when it’s ready.
+The time depends on the website. I’ll show our progress and bring up the report when it’s ready.
 
 ## P080-followup — audit-duration: tell me more / what next / explain that after this topic
 
@@ -1006,7 +1006,7 @@ Named fields: site.
 
 ## M-integrity — Report state or operation: integrity
 
-Progress is simulated, and each attempt uses the same fixed PDF report. It doesn’t run a live crawl or generate new findings for the selected site.
+I review public website pages and generate a new report from the observations collected. The report explains any checks that were unavailable. I do not invent findings.
 
 ## M-summary — Report state or operation: summary
 

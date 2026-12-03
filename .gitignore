@@ -21,3 +21,8 @@ qa/*.jpeg
 qa/*.webp
 qa/font-audit.json
 qa/font-audit-updated.json
+
+# Private audit configuration and runtime files
+server/config.php
+server/data/
+server/vendor/

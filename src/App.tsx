@@ -14,7 +14,7 @@ import './chatAppearance.css';
 import { CHAT_APPEARANCE } from './chatAppearance';
 import { customers, actions } from './demo';
 import { products, analytics, revenueSummary } from './fixtures';
-import { AuditStore } from './audit';
+import { AuditStore, requestedAuditUrl } from './audit';
 import { converse } from './conversation';
 import type { ConversationMemory } from './conversation';
 import { AuditCard } from './AuditCards';
@@ -31,7 +31,7 @@ type Entry = {
     id: string;
     runId: string;
 };
-const reportUrl = new URL(`${import.meta.env.BASE_URL}auditreport.pdf`, document.baseURI).href;
+
 export function App() {
     const [customerId, setCustomerId] = useState('pela'), [chats, setChats] = useState<Record<string, Entry[]>>({}), [input, setInput] = useState(''), [dialog, setDialog] = useState(''), [drawer, setDrawer] = useState(''), [menuOpen, setMenuOpen] = useState(false), [toast, setToast] = useState(''), [reduced, setReduced] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches), [helper, setHelper] = useState(''), [refreshing, setRefreshing] = useState(''), [shareUrl, setShareUrl] = useState(''), [menuAnchor,setMenuAnchor]=useState({top:4,right:20,paddingRight:30});
     const [store] = useState(() => new AuditStore());
@@ -45,7 +45,9 @@ export function App() {
     useEffect(() => () => { reportRequests.current.forEach(controller => controller.abort()); feedbackTimers.current.forEach(timer => clearTimeout(timer)); }, []);
     const customer = customers.find(c => c.id === customerId)!;
     const entries = chats[customerId] || [];
+    const [reportErrorUrl,setReportErrorUrl]=useState('');
     const working = runs.some(run => run.customerId === customerId && run.status === 'running');
+    useEffect(() => { if (!reduced) { const image = new Image(); image.src = asset('bear-working.gif'); } }, [reduced]);
     useEffect(() => { const stop = store.startClock(); return () => { stop(); store.reset(); }; }, [store]);
     useEffect(() => {
         let i = 0;
@@ -194,7 +196,7 @@ export function App() {
         setInput('');
         if (field.current)
             field.current.style.height = 'auto';
-        const run = store.start(id, site || customers.find(customer => customer.id === id)!.domain);
+        const run = store.start(id, requestedAuditUrl(request,site || customers.find(customer => customer.id === id)!.domain));
         if (!run)
             return;
         append(id, text('user', request), ...(acknowledgement?[text('assistant',acknowledgement)]:[]), { kind: 'audit', id: run.id, runId: run.id });
@@ -217,15 +219,16 @@ export function App() {
         if (result.action === 'audit') {
             if(result.targets?.length){
                 delete conversationMemory.current[customerId];
-                const cards=result.targets.map(target=>{const run=store.start(customerId,target.site);return {kind:'audit' as const,id:run.id,runId:run.id}});
+                const cards=result.targets.map(target=>{const run=store.start(customerId,requestedAuditUrl(value,target.site));return {kind:'audit' as const,id:run.id,runId:run.id}});
                 append(customerId,text('user',value),...(result.text?[text('assistant',result.text)]:[]),...cards);
             }else startAudit(result.customerId,value,result.site,result.text);
         }
         else if(result.action==='report'){
             append(customerId,text('user',value),text('assistant',result.text));
-            if(result.operation==='open')window.open(reportUrl,'_blank','noopener,noreferrer');
-            else if(result.operation==='download')void downloadReport();
-            else void share(reportUrl,'SEO Audit Report');
+            const selectedRun=runs.find(run=>run.id===result.runId);
+            if(selectedRun?.reportUrl){if(result.operation==='open')window.open(selectedRun.reportUrl,'_blank','noopener,noreferrer');
+            else if(result.operation==='download')void downloadReport(selectedRun.reportUrl);
+            else void share(selectedRun.reportUrl,'SEO Audit Report');}
         }
         else {
             if (result.action === 'stop') stopTask();
@@ -284,7 +287,7 @@ export function App() {
             }
         }
     }
-    async function downloadReport() {
+    async function downloadReport(reportUrl:string) {
         const controller = new AbortController();
         reportRequests.current.add(controller);
         try {
@@ -302,8 +305,7 @@ export function App() {
             setTimeout(() => URL.revokeObjectURL(url), 1000);
         }
         catch (error) {
-            if ((error as Error).name !== 'AbortError')
-                setDialog('Report unavailable');
+            if ((error as Error).name !== 'AbortError'){setReportErrorUrl(reportUrl);setDialog('Report unavailable');}
         }
         finally {
             reportRequests.current.delete(controller);
@@ -334,13 +336,13 @@ export function App() {
    <div className="nav-bottom">{[{ label: 'Support', icon: Lifebuoy }, { label: 'Billing', icon: Wallet }, { label: 'Settings', icon: ToggleLeft }].map(action => <button key={action.label} onClick={() => { setDrawer(''); setDialog(action.label); }}><action.icon size={25}/>{action.label}</button>)}</div>
   </aside>
   <main className="chat" data-chat-appearance={CHAT_APPEARANCE} inert={!!drawer || menuOpen}>
-   <div className="agent-header"><div className="bear-frame"><img src={asset(reduced ? 'bear-still.png' : 'bear.gif')} alt={reduced ? 'WSI+ bear mascot' : 'Animated WSI+ bear mascot'}/></div><div className="identity"><strong>WSI<span>+</span></strong><span className="agent-status" role="status" aria-live="polite">{working ? '🛠️ is working' : 'Is Ready'}</span></div></div>
+   <div className="agent-header"><div className={`bear-frame${working ? ' bear-working' : ''}`}><img src={asset(working ? (reduced ? 'bear-working-still.png' : 'bear-working.gif') : (reduced ? 'bear-still.png' : 'bear.gif'))} alt={working ? 'WSI+ bear working on a laptop' : 'WSI+ bear mascot'}/></div><div className="identity"><strong>WSI<span>+</span></strong><span className="agent-status" role="status" aria-live="polite">{working ? '🛠️ is working' : 'Is Ready'}</span></div></div>
    {entries.length === 0 ? <div className="welcome"><div className="suggestions">{actions.filter(a => ['prospects', 'outbound', 'seo'].includes(a.id)).map(action => <button key={action.id} onClick={event => { if (event.detail < 2)
             exploreTask(action.id); }}><action.icon size={35}/><span>{action.id === 'prospects' ? 'Find Prospects' : action.label}</span></button>)}</div></div> : <div className="conversation" ref={conversation} aria-label={`${customer.name} conversation`}>
     {entries.map(entry => {
                 if (entry.kind === 'audit') {
                     const run = runs.find(r => r.id === entry.runId);
-                    return run ? <AuditCard key={entry.id} run={run} followProgress={run.id === runs.filter(item => item.customerId === customerId && item.status === 'running').at(-1)?.id} reportUrl={reportUrl} onDownload={() => void downloadReport()} onShare={() => void share(new URL(reportUrl, location.href).href, 'SEO Audit Report')}/> : null;
+                    return run ? <AuditCard key={entry.id} run={run} followProgress={run.id === runs.filter(item => item.customerId === customerId && item.status === 'running').at(-1)?.id} reportUrl={run.reportUrl||''} onDownload={() => run.reportUrl&&void downloadReport(run.reportUrl)} onShare={() => run.reportUrl&&void share(run.reportUrl, 'SEO Audit Report')}/> : null;
                 }
                 return <article key={entry.id} className={`message ${entry.role}`}><span className="message-author">{entry.role === 'user' ? 'You' : 'WSI+'}</span><div>{entry.text}</div></article>;
             })}
@@ -361,7 +363,7 @@ export function App() {
             if (event.target === modal.current)
                 setDialog('');
         }}><div className="dialog-heading"><h2 id="dialog-title">{dialog}</h2><button aria-label="Close dialog" onClick={() => setDialog('')}><X /></button></div>
-   {dialog === 'Profile' ? <div className="account-panel"><img src={asset('avatar.jpg')} alt="John Smith"/><strong>John Smith</strong><span>jsmith@wsi.ai</span></div> : dialog === 'WSI Directory' ? <div className="account-panel"><strong>John Smith</strong><span>jsmith@wsi.ai</span></div> : dialog === 'Switch Accounts' ? <div className="account-panel"><strong>John Smith</strong><span>jsmith@wsi.ai</span><p>This is your current account.</p><button className="reset-button" onClick={() => setDialog('')}>Continue as John Smith</button></div> : dialog === 'Support' ? <><p>WSI+ support</p><p>John Smith · jsmith@wsi.ai</p><p>Audit progress is simulated and completed attempts use a fixed report.</p></> : dialog === 'Billing' ? <><span className="plan-badge">SAMPLE PLAN</span><h3>WSI+ Professional</h3><p>Your dedicated digital marketing workspace.</p><div className="billing-line"><span>Monthly subscription</span><strong>$199 CAD</strong></div><p className="muted">Illustrative billing details. There is no active subscription or payment processing.</p></> : dialog === 'Report unavailable' ? <p>{assistantResponse('R040')} <a href={reportUrl} target="_blank" rel="noopener noreferrer">Open the report directly</a>.</p> : dialog === 'Share link' ? <><p>Copy this link:</p><input aria-label="Share link" readOnly value={shareUrl} onFocus={event => event.target.select()}/></> : <><label className="setting-row"><span>Reduce motion<small>Use a still mascot and disable transitions.</small></span><input type="checkbox" checked={reduced} onChange={event => setReduced(event.target.checked)}/></label><button className="reset-button" onClick={() => reset()}><ArrowClockwise /> Reset demo</button></>}
+   {dialog === 'Profile' ? <div className="account-panel"><img src={asset('avatar.jpg')} alt="John Smith"/><strong>John Smith</strong><span>jsmith@wsi.ai</span></div> : dialog === 'WSI Directory' ? <div className="account-panel"><strong>John Smith</strong><span>jsmith@wsi.ai</span></div> : dialog === 'Switch Accounts' ? <div className="account-panel"><strong>John Smith</strong><span>jsmith@wsi.ai</span><p>This is your current account.</p><button className="reset-button" onClick={() => setDialog('')}>Continue as John Smith</button></div> : dialog === 'Support' ? <><p>WSI+ support</p><p>John Smith · jsmith@wsi.ai</p><p>Audits review public website pages and generate a report from the observations collected.</p></> : dialog === 'Billing' ? <><span className="plan-badge">SAMPLE PLAN</span><h3>WSI+ Professional</h3><p>Your dedicated digital marketing workspace.</p><div className="billing-line"><span>Monthly subscription</span><strong>$199 CAD</strong></div><p className="muted">Illustrative billing details. There is no active subscription or payment processing.</p></> : dialog === 'Report unavailable' ? <p>{assistantResponse('R040')} <a href={reportErrorUrl} target="_blank" rel="noopener noreferrer">Open the report directly</a>.</p> : dialog === 'Share link' ? <><p>Copy this link:</p><input aria-label="Share link" readOnly value={shareUrl} onFocus={event => event.target.select()}/></> : <><label className="setting-row"><span>Reduce motion<small>Use a still mascot and disable transitions.</small></span><input type="checkbox" checked={reduced} onChange={event => setReduced(event.target.checked)}/></label><button className="reset-button" onClick={() => reset()}><ArrowClockwise /> Reset demo</button></>}
   </dialog>
   {toast && <div className="toast" role="status"><Check size={18}/>{toast}</div>}
  </div>;

@@ -104,7 +104,7 @@
   {
     "id": "R015",
     "trigger": "Audit duration",
-    "text": "The audit takes about 21 seconds. I’ll show its progress and bring up the report when it’s ready.",
+    "text": "The time depends on the website. I’ll show our progress and bring up the report when it’s ready.",
     "variables": [],
     "source": "src/conversation.ts"
   },
@@ -277,7 +277,7 @@
   {
     "id": "R044",
     "trigger": "Starting a single audit",
-    "text": "On it! I’m starting the SEO audit for {{1}} now. I’ll bring up the report when it’s ready.",
+    "text": "On it! I’m starting the SEO audit for {{1}} now.",
     "variables": [
       "audit website"
     ],
@@ -1534,7 +1534,7 @@
   {
     "id": "P080-reply",
     "trigger": "audit-duration: How long does an SEO audit take?",
-    "text": "The audit takes about 21 seconds. I’ll show its progress and bring up the report when it’s ready.",
+    "text": "The time depends on the website. I’ll show our progress and bring up the report when it’s ready.",
     "variables": [],
     "source": "src/promptLibrary.ts"
   },
@@ -1789,7 +1789,7 @@
   {
     "id": "M-integrity",
     "trigger": "Report state or operation: integrity",
-    "text": "Progress is simulated, and each attempt uses the same fixed PDF report. It doesn’t run a live crawl or generate new findings for the selected site.",
+    "text": "I review public website pages and generate a new report from the observations collected. The report explains any checks that were unavailable. I do not invent findings.",
     "variables": [],
     "namedFields": [],
     "source": "src/reportConversation.ts"

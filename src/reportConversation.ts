@@ -10,7 +10,7 @@ export const reportMessages={
  download:'I’m downloading the completed SEO Audit Report for {site}.',
  share:'I’m opening the sharing options for the completed SEO Audit Report for {site}.',
  ready:'The completed SEO Audit Report for {site} is ready to open, share, or download in this conversation.',
- integrity:'Progress is simulated, and each attempt uses the same fixed PDF report. It doesn’t run a live crawl or generate new findings for the selected site.',
+ integrity:'I review public website pages and generate a new report from the observations collected. The report explains any checks that were unavailable. I do not invent findings.',
  summary:'Report summarization isn’t available yet for {site}. The full report can be opened from its card.',
 } as const;
 export type ReportFields={site?:string;step?:number;total?:number;stage?:string};
@@ -27,6 +27,6 @@ export function reportRequest(text:string):ReportRequest|undefined{
  if(/\b(?:how|can i|could i|where)\b.*\b(?:share|send|hand|open|download|export)\b/i.test(text))return 'guidance';
 }
 export function selectReportRun(runs:readonly AuditRun[], site:string, ownerId:string):AuditRun|undefined{
- const matching=runs.filter(run=>run.site===site||(!site&&run.customerId===ownerId));
- return matching.filter(run=>run.status==='complete').at(-1)||matching.at(-1);
+ const matching=runs.filter(run=>run.site===site||run.requestedUrl===site||(!site&&run.customerId===ownerId));
+ return matching.filter(run=>run.status==='complete'||run.status==='partial').at(-1)||matching.at(-1);
 }
